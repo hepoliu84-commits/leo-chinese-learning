@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EP01 | Learn Chinese with Leo</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, "Microsoft YaHei", sans-serif;
+      background: #f7f8fa;
+      color: #263238;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #263b50;
+      color: white;
+      padding: 36px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+    }
+
+    header p {
+      margin: 0;
+      color: #dce5ec;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 18px;
+    }
+
+    .intro {
+      background: white;
+      padding: 24px;
+      border-radius: 12px;
+      margin-bottom: 24px;
+    }
+
+    .scene {
+      background: white;
+      padding: 22px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+
+    .scene h2 {
+      font-size: 20px;
+      margin-top: 0;
+      color: #263b50;
+      border-bottom: 1px solid #e5e9ed;
+      padding-bottom: 10px;
+    }
+
+    .sentence {
+      padding: 14px 0;
+      border-bottom: 1px solid #edf0f2;
+    }
+
+    .sentence:last-child {
+      border-bottom: none;
+    }
+
+    .chinese {
+      font-size: 20px;
+      margin-bottom: 4px;
+    }
+
+    .pinyin {
+      color: #718096;
+      font-size: 15px;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    button {
+      background: #e8eef4;
+      border: none;
+      border-radius: 6px;
+      padding: 9px 15px;
+      cursor: pointer;
+      color: #263b50;
+    }
+
+    button:hover {
+      background: #d6e1eb;
+    }
+
+    .play-button {
+      background: #263b50;
+      color: white;
+    }
+
+    .play-button:hover {
+      background: #385570;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 15px;
+      color: #89939c;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 23px;
+      }
+
+      .chinese {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Learn Chinese with Leo</h1>
+    <p>EP01 · A Day Before Opening the Coffee Shop</p>
+  </header>
+
+  <main>
+
+    <section class="intro">
+      <h2>逐句学习 · Sentence by Sentence</h2>
+      <p>跟着莱奥的故事，一句一句学习中文。</p>
+
+      <div class="controls">
+        <button onclick="togglePinyin()">显示 / 隐藏拼音</button>
+        <button onclick="setSpeed(0.75)">0.75× 慢速</button>
+        <button onclick="setSpeed(1)">1× 正常速度</button>
+      </div>
+    </section>
+
+    <section id="lesson-content">
+      <!-- 后续在这里添加13个场景和285句内容 -->
+    </section>
+
+  </main>
+
+  <footer>
+    Learn Chinese with Leo · Free Chinese Learning Materials
+  </footer>
+
+  <script>
+    let showPinyin = true;
+    let playbackSpeed = 1;
+
+    function togglePinyin() {
+      showPinyin = !showPinyin;
+
+      document.querySelectorAll(".pinyin").forEach(item => {
+        item.style.display = showPinyin ? "block" : "none";
+      });
+    }
+
+    function setSpeed(speed) {
+      playbackSpeed = speed;
+    }
+  </script>
+
+</body>
+</html>
