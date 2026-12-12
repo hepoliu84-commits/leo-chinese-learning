@@ -1,1 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learn Chinese with Leo | 和Leo一起学中文</title>
 
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, "Microsoft YaHei", sans-serif;
+    color: #263238;
+    background: #f7f8fa;
+    line-height: 1.7;
+}
+
+header {
+    background: #ffffff;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    color: #263c50;
+}
+
+nav a {
+    margin-left: 24px;
+    color: #52616b;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #c47b45;
+}
+
+.hero {
+    background: #e9eef1;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin: 0 0 10px;
+    color: #263c50;
+}
+
+.hero p {
+    color: #596b78;
+    font-size: 17px;
+    margin: 8px 0;
+}
+
+.container {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 45px 22px;
+}
+
+.section-title {
+    font-size: 25px;
+    color: #263c50;
+    margin-bottom: 8px;
+}
+
+.section-intro {
+    color: #71808a;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.episode {
+    background: white;
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+}
+
+.episode-label {
+    color: #b87543;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.episode h3 {
+    font-size: 23px;
+    margin: 8px 0;
+    color: #263c50;
+}
+
+.video-placeholder {
+    background: #263c50;
+    color: white;
+    border-radius: 10px;
+    min-height: 260px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 22px 0;
+    padding: 25px;
+}
+
+.video-placeholder span {
+    font-size: 16px;
+    color: #e4e9ed;
+}
+
+.scenes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.scene {
+    background: white;
+    border: 1px solid #e8ecef;
+    border-radius: 8px;
+    padding: 13px 16px;
+    color: #40515e;
+    font-size: 14px;
+}
+
+.scene-number {
+    color: #bd8050;
+    font-weight: bold;
+    margin-right: 9px;
+}
+
+.resources {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+}
+
+.resource {
+    background: white;
+    border: 1px solid #e8ecef;
+    border-radius: 9px;
+    padding: 19px;
+}
+
+.resource h3 {
+    font-size: 16px;
+    margin: 0 0 5px;
+    color: #344b5e;
+}
+
+.resource p {
+    font-size: 13px;
+    color: #84919a;
+    margin: 0;
+}
+
+.status {
+    display: inline-block;
+    margin-top: 10px;
+    color: #a16e43;
+    background: #f8f0e9;
+    border-radius: 4px;
+    padding: 3px 9px;
+    font-size: 12px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    background: #263c50;
+    color: #dce4e9;
+    font-size: 13px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .scenes,
+    .resources {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        padding: 32px 16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Learn Chinese with Leo</div>
+    <nav>
+        <a href="#episode">Episodes</a>
+        <a href="#scenes">Scenes</a>
+        <a href="#materials">Study Materials</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Learn Chinese with Leo</h1>
+    <p>和Leo一起学中文</p>
+    <p>Follow Leo's life in China and learn Chinese through stories.</p>
+</section>
+
+<main>
+
+<section class="container" id="episode">
+    <div class="episode">
+        <div class="episode-label">EPISODE 01</div>
+        <h3>开店前的一天</h3>
+        <p>Leo来到中国沈阳，准备开一家自己的咖啡店。今天，他要找店铺、买东西、认识新朋友，还要安排店铺装修。</p>
+
+        <div class="video-placeholder">
+            <span>EP01 视频播放区域<br>Video will be added here</span>
+        </div>
+
+        <p><strong>本集学习内容：</strong> HSK 1 基础词汇、日常生活表达和简单中文对话。</p>
+    </div>
+</section>
+
+<section class="container" id="scenes">
+    <h2 class="section-title">Story Scenes</h2>
+    <p class="section-intro">跟随Leo，逐个场景学习真实生活中的中文。</p>
+
+    <div class="scenes">
+        <div class="scene"><span class="scene-number">01</span>早上在家：和妈妈打电话</div>
+        <div class="scene"><span class="scene-number">02</span>早餐店：买早餐</div>
+        <div class="scene"><span class="scene-number">03</span>路上：坐出租车</div>
+        <div class="scene"><span class="scene-number">04</span>街上：问路</div>
+        <div class="scene"><span class="scene-number">05</span>房产中介：看店铺</div>
+        <div class="scene"><span class="scene-number">06</span>文具店：认识李波</div>
+        <div class="scene"><span class="scene-number">07</span>超市：买东西</div>
+        <div class="scene"><span class="scene-number">08</span>店铺：讨论装修</div>
+        <div class="scene"><span class="scene-number">09</span>打电话：联系大伟</div>
+        <div class="scene"><span class="scene-number">10</span>店铺：大伟来帮忙</div>
+        <div class="scene"><span class="scene-number">11</span>街上：一起散步</div>
+        <div class="scene"><span class="scene-number">12</span>饭馆：一个人吃晚饭</div>
+        <div class="scene"><span class="scene-number">13</span>晚上在家：和妈妈视频</div>
+    </div>
+</section>
+
+<section class="container" id="materials">
+    <h2 class="section-title">Free Study Materials</h2>
+    <p class="section-intro">本集学习资料全部免费，帮助你复习和练习。</p>
+
+    <div class="resources">
+        <div class="resource">
+            <h3>01 · 剧本文稿</h3>
+            <p>完整中文剧本、拼音和句子编号。</p>
+            <span class="status">即将添加</span>
+        </div>
+
+        <div class="resource">
+            <h3>02 · 重点生词表</h3>
+            <p>本集重点词汇及例句。</p>
+            <span class="status">即将添加</span>
+        </div>
+
+        <div class="resource">
+            <h3>03 · 本集语法要点</h3>
+            <p>重要语法结构和使用说明。</p>
+            <span class="status">即将添加</span>
+        </div>
+
+        <div class="resource">
+            <h3>04 · 阅读理解小故事</h3>
+            <p>通过故事复习本集内容。</p>
+            <span class="status">即将添加</span>
+        </div>
+
+        <div class="resource">
+            <h3>05 · 课后练习与参考答案</h3>
+            <p>检查你的学习成果。</p>
+            <span class="status">即将添加</span>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>Learn Chinese with Leo · 和Leo一起学中文</p>
+    <p>Learn Chinese through stories and everyday life.</p>
+    <p>All study materials are free.</p>
+</footer>
+
+</body>
+</html>
