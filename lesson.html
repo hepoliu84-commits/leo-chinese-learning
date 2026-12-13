@@ -120,6 +120,46 @@
       header h1 { font-size: 23px; }
       .chinese { font-size: 18px; }
     }
+        .materials {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 30px 20px;
+      background: white;
+      border-radius: 12px;
+    }
+
+    .materials h2 {
+      color: #263b50;
+      margin-top: 0;
+      text-align: center;
+    }
+
+    .material-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      padding: 15px 5px;
+      border-bottom: 1px solid #e5e9ed;
+    }
+
+    .material-item a {
+      color: #2869a6;
+      text-decoration: none;
+      font-weight: bold;
+      white-space: nowrap;
+    }
+
+    .material-item a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      .material-item {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
   </style>
 </head>
 
@@ -685,6 +725,34 @@ function playAudio(number) {
   });
 }
 </script>
+<section class="materials">
+  <h2>Free Study Materials</h2>
+  <p>Download the free learning materials for this episode.</p>
 
+  <div class="material-item">
+    <span>01 · Complete Script</span>
+    <a href="materials/01_剧本文稿.pdf" download>Download PDF</a>
+  </div>
+
+  <div class="material-item">
+    <span>02 · Vocabulary List</span>
+    <a href="materials/02_重点生词表.pdf" download>Download PDF</a>
+  </div>
+
+  <div class="material-item">
+    <span>03 · Grammar Notes</span>
+    <a href="materials/03_本集语法要点.pdf" download>Download PDF</a>
+  </div>
+
+  <div class="material-item">
+    <span>04 · Reading Comprehension</span>
+    <a href="materials/04_阅读理解小故事.pdf" download>Download PDF</a>
+  </div>
+
+  <div class="material-item">
+    <span>05 · Exercises & Answers</span>
+    <a href="materials/05_课后练习 + 参考答案.pdf" download>Download PDF</a>
+  </div>
+</section>
 </body>
 </html>
