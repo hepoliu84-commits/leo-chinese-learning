@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -31,11 +30,19 @@ h2{color:#263b50;font-size:21px;line-height:1.4;margin:0 0 9px}
 .material-name small{display:block;color:#87929a;font-size:12px;margin-top:1px}
 .material-item a{white-space:nowrap;text-decoration:none;font-size:14px;font-weight:600;color:#28658d}
 .material-item a:hover{text-decoration:underline}
-.video-placeholder{aspect-ratio:16/9;width:100%;background:#eef1f3;border:1px dashed #cbd3d9;border-radius:8px;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:#65737d}
-.video-placeholder strong{display:block;color:#42525d;font-size:16px;margin-bottom:5px}
-.video-note{font-size:13px;margin:0}
-.video-actions{margin-top:14px;font-size:14px}
-.video-actions a{text-decoration:none;font-weight:600}
+
+/* YouTube 视频区域 */
+.video-embed{position:relative;width:100%;aspect-ratio:16/9;background:#111;border-radius:8px;overflow:hidden}
+.video-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:15px}
+.video-actions a{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-size:14px;font-weight:700;border-radius:6px;padding:10px 16px}
+.video-primary{background:#c9362b;color:#fff}
+.video-primary:hover{background:#ad2c23}
+.video-subscribe{background:#263b50;color:#fff}
+.video-subscribe:hover{background:#3c5870}
+.video-study{color:#28658d;padding-left:2px!important;padding-right:2px!important}
+.video-caption{font-size:13px;color:#77848d;margin:10px 0 0}
+
 .learning-intro{margin-bottom:16px}
 .learning-intro p{margin:0;color:#68757e;font-size:14px}
 .learning-toolbar{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:16px 0 18px}
@@ -67,6 +74,7 @@ main{width:calc(100% - 22px);margin:18px auto 34px}
 .chinese{font-size:18px}
 .learning-toolbar{gap:7px}
 .learning-toolbar button{padding:8px 10px;font-size:13px}
+.video-actions a{font-size:13px;padding:9px 12px}
 }
 </style>
 </head>
@@ -127,13 +135,25 @@ main{width:calc(100% - 22px);margin:18px auto 34px}
 
 <section class="panel" id="video">
 <h2>本集视频</h2>
-<div class="video-placeholder">
-<div>
-<strong>视频即将上线</strong>
-<p class="video-note">YouTube 视频发布后，我们会在这里添加播放窗口。</p>
+
+<div class="video-embed">
+<iframe
+src="https://www.youtube-nocookie.com/embed/prKp7qxsVws"
+title="Leo Gets Ready to Open a Café in China | HSK 1 Chinese Listening &amp; Conversation Practice | Leo in China #1"
+loading="lazy"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+referrerpolicy="strict-origin-when-cross-origin"
+allowfullscreen>
+</iframe>
 </div>
+
+<div class="video-actions">
+<a class="video-primary" href="https://youtu.be/prKp7qxsVws" target="_blank" rel="noopener noreferrer">▶ 在 YouTube 观看本集</a>
+<a class="video-subscribe" href="https://www.youtube.com/@opendoorchinese?sub_confirmation=1" target="_blank" rel="noopener noreferrer">订阅 YouTube 频道</a>
+<a class="video-study" href="#learning">从第一句开始学习 ↓</a>
 </div>
-<p class="video-actions"><a href="#learning">从第一句开始学习 ↓</a></p>
+
+<p class="video-caption">建议在 YouTube 观看、点赞并订阅，支持我们持续制作免费的中文学习内容。</p>
 </section>
 
 <section id="learning">
@@ -301,8 +321,7 @@ main{width:calc(100% - 22px);margin:18px auto 34px}
 
 <footer>Learn Chinese with Leo · 免费学习，随时开始。</footer>
 
-<script>
-const scenes = [
+<script>const scenes = [
 {
 title: "场景 2 早餐店・早上｜买早饭",
 lines: [
@@ -318,7 +337,7 @@ lines: [
 ["店员","要牛奶吗？还有面包。","yào niú nǎi ma？hái yǒu miàn bāo。"],
 ["莱奥","面包贵不贵？","miàn bāo guì bù guì？"],
 ["店员","不贵，很便宜。","bù guì，hěn pián yi。"],
-["莱奥","好。一个面包，一杯牛奶。","hǎo。yí gè miàn bāo，yí bēi niú nǎi。"],
+["莱奥","好。一个面包，一杯牛奶。","hǎo。yí gè miàn bāo，yì bēi niú nǎi。"],
 ["店员","粥也很好吃，要吗？","zhōu yě hěn hǎo chī，yào ma？"],
 ["莱奥","好，一碗粥。一共多少钱？","hǎo，yí wǎn zhōu。yí gòng duō shao qián？"],
 ["店员","一共十二块。","yí gòng shí èr kuài。"],
