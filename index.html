@@ -1,431 +1,718 @@
+
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Learn Chinese with Leo | 和Leo一起学中文</title>
-
+<meta name="description" content="Learn Chinese with Leo EP01. 免费学习中文：真实生活对话、逐句音频、拼音显示和五份学习资料。">
+<title>EP01 | Learn Chinese with Leo</title>
 <style>
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    font-family: Arial, "Microsoft YaHei", sans-serif;
-    color: #34424c;
-    background: #f7f8fa;
-    line-height: 1.7;
-}
-
-header {
-    background: #ffffff;
-    border-bottom: 1px solid #e9edf0;
-    padding: 17px 6%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.logo {
-    font-size: 19px;
-    font-weight: bold;
-    color: #263c50;
-}
-
-nav {
-    display: flex;
-    gap: 25px;
-}
-
-nav a {
-    color: #596975;
-    text-decoration: none;
-    font-size: 14px;
-}
-
-nav a:hover {
-    color: #b8794b;
-}
-
-.hero {
-    background: #eaf0f3;
-    text-align: center;
-    padding: 62px 20px;
-}
-
-.hero h1 {
-    color: #263c50;
-    font-size: 36px;
-    margin: 0 0 8px;
-}
-
-.hero .chinese-title {
-    font-size: 19px;
-    color: #536978;
-    margin: 0 0 15px;
-}
-
-.hero .intro {
-    color: #657783;
-    font-size: 15px;
-    margin: 0;
-}
-
-.container {
-    max-width: 900px;
-    margin: 0 auto;
-    padding: 42px 22px;
-}
-
-.section-title {
-    color: #263c50;
-    font-size: 23px;
-    margin: 0 0 5px;
-}
-
-.section-intro {
-    color: #7a8992;
-    font-size: 14px;
-    margin: 0 0 22px;
-}
-
-.episode-card {
-    background: #ffffff;
-    border-radius: 12px;
-    padding: 26px;
-    box-shadow: 0 3px 15px rgba(0,0,0,0.035);
-}
-
-.episode-label {
-    color: #b8794b;
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 1.5px;
-}
-
-.episode-card h3 {
-    color: #263c50;
-    font-size: 23px;
-    margin: 6px 0 10px;
-}
-
-.episode-description {
-    color: #63737e;
-    font-size: 14px;
-    margin: 0 0 20px;
-}
-
-.video-placeholder {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    background: #263c50;
-    color: #e5ebef;
-    border-radius: 9px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    font-size: 15px;
-    padding: 20px;
-}
-
-.learning-note {
-    color: #687984;
-    font-size: 14px;
-    margin: 18px 0 0;
-}
-
-.materials {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 13px;
-}
-
-.material-item {
-    background: #ffffff;
-    border: 1px solid #e8ecef;
-    border-radius: 9px;
-    padding: 17px 18px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 12px;
-}
-
-.material-info h3 {
-    color: #344b5e;
-    font-size: 15px;
-    margin: 0 0 3px;
-}
-
-.material-info p {
-    color: #84919a;
-    font-size: 12px;
-    margin: 0;
-}
-
-.download-link {
-    flex-shrink: 0;
-    display: inline-block;
-    background: #edf2f4;
-    color: #344b5e;
-    text-decoration: none;
-    font-size: 13px;
-    padding: 7px 13px;
-    border-radius: 5px;
-}
-
-.download-link:hover {
-    background: #dfe8ec;
-}
-
-.learning-card {
-    background: #ffffff;
-    border: 1px solid #e8ecef;
-    border-radius: 10px;
-    padding: 24px;
-}
-
-.learning-card h3 {
-    color: #344b5e;
-    font-size: 19px;
-    margin: 0 0 7px;
-}
-
-.learning-card p {
-    color: #71808a;
-    font-size: 14px;
-    margin: 0 0 17px;
-}
-
-.learning-link {
-    display: inline-block;
-    background: #263c50;
-    color: #ffffff;
-    text-decoration: none;
-    padding: 10px 20px;
-    border-radius: 6px;
-    font-size: 14px;
-}
-
-.learning-link:hover {
-    background: #3b566d;
-}
-
-footer {
-    background: #263c50;
-    color: #dce4e9;
-    text-align: center;
-    padding: 25px 15px;
-    font-size: 13px;
-}
-
-footer p {
-    margin: 4px 0;
-}
-
-@media (max-width: 650px) {
-    header {
-        flex-direction: column;
-        gap: 12px;
-    }
-
-    nav {
-        gap: 18px;
-    }
-
-    .hero {
-        padding: 48px 18px;
-    }
-
-    .hero h1 {
-        font-size: 29px;
-    }
-
-    .container {
-        padding: 32px 16px;
-    }
-
-    .materials {
-        grid-template-columns: 1fr;
-    }
-
-    .episode-card {
-        padding: 19px;
-    }
-
-    .material-item {
-        padding: 15px;
-    }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#f6f7f8;color:#293640;font-family:Arial,"Microsoft YaHei",sans-serif;line-height:1.7}
+a{color:#28658d}
+.site-header{background:#263b50;color:#fff;padding:34px 18px;text-align:center}
+.site-header h1{font-size:28px;line-height:1.3;margin:0 0 8px;font-weight:650;letter-spacing:.2px}
+.site-header p{margin:0;color:#d9e3eb;font-size:15px}
+main{width:min(920px,calc(100% - 32px));margin:28px auto 48px}
+section{margin:0 0 22px}
+.panel{background:#fff;border:1px solid #e8ecef;border-radius:10px;padding:22px 24px}
+.eyebrow{font-size:12px;letter-spacing:1.3px;text-transform:uppercase;color:#8a969f;margin:0 0 5px}
+h2{color:#263b50;font-size:21px;line-height:1.4;margin:0 0 9px}
+.course-title{font-size:25px;margin:0 0 8px}
+.course-desc{margin:0;color:#596873}
+.course-meta{display:flex;gap:9px 20px;flex-wrap:wrap;margin-top:17px;color:#64727c;font-size:14px}
+.course-meta span{white-space:nowrap}
+.section-intro{margin:0 0 13px;color:#68757e;font-size:14px}
+.material-list{margin-top:10px}
+.material-item{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:11px 2px;border-bottom:1px solid #edf0f2}
+.material-item:last-child{border-bottom:0}
+.material-name{font-size:15px;color:#34434d}
+.material-name small{display:block;color:#87929a;font-size:12px;margin-top:1px}
+.material-item a{white-space:nowrap;text-decoration:none;font-size:14px;font-weight:600;color:#28658d}
+.material-item a:hover{text-decoration:underline}
+.video-placeholder{aspect-ratio:16/9;width:100%;background:#eef1f3;border:1px dashed #cbd3d9;border-radius:8px;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:#65737d}
+.video-placeholder strong{display:block;color:#42525d;font-size:16px;margin-bottom:5px}
+.video-note{font-size:13px;margin:0}
+.video-actions{margin-top:14px;font-size:14px}
+.video-actions a{text-decoration:none;font-weight:600}
+.learning-intro{margin-bottom:16px}
+.learning-intro p{margin:0;color:#68757e;font-size:14px}
+.learning-toolbar{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:16px 0 18px}
+.learning-toolbar button,.play-button{border:0;border-radius:6px;padding:9px 14px;background:#e8eef3;color:#263b50;cursor:pointer;font-size:14px}
+.learning-toolbar button:hover{background:#dce6ed}
+.learning-toolbar .active{background:#263b50;color:white}
+.scene-nav{display:flex;gap:7px;flex-wrap:wrap;padding:13px 0 18px;margin-bottom:18px;border-bottom:1px solid #e9edf0}
+.scene-nav a{font-size:13px;text-decoration:none;color:#526675;background:#f1f4f6;padding:5px 9px;border-radius:5px}
+.scene-nav a:hover{background:#e4ebf0}
+.scene{background:#fff;border:1px solid #e8ecef;border-radius:9px;padding:20px 22px;margin:0 0 15px;scroll-margin-top:18px}
+.scene h2{font-size:18px;margin:0 0 7px;padding-bottom:11px;border-bottom:1px solid #e9edf0}
+.sentence{position:relative;padding:13px 0 14px;border-bottom:1px solid #edf0f2}
+.sentence:last-child{border-bottom:0;padding-bottom:2px}
+.speaker{font-size:13px;color:#82909a;margin-bottom:2px}
+.chinese{font-size:19px;line-height:1.6;color:#293640;margin-bottom:2px}
+.pinyin{font-size:14px;color:#7a8790;line-height:1.55}
+.play-button{background:#263b50;color:#fff;padding:5px 11px;margin-top:7px;font-size:13px}
+.play-button:hover{background:#3c5870}
+footer{text-align:center;padding:26px 16px 34px;color:#89949b;font-size:13px}
+@media(max-width:600px){
+.site-header{padding:27px 15px}
+.site-header h1{font-size:23px}
+main{width:calc(100% - 22px);margin:18px auto 34px}
+.panel{padding:18px 16px}
+.course-title{font-size:21px}
+.material-item{align-items:flex-start}
+.material-name{font-size:14px}
+.scene{padding:17px 15px}
+.chinese{font-size:18px}
+.learning-toolbar{gap:7px}
+.learning-toolbar button{padding:8px 10px;font-size:13px}
 }
 </style>
 </head>
-
 <body>
 
-<header>
-    <div class="logo">Learn Chinese with Leo</div>
-
-    <nav>
-        <a href="#episode">Episodes</a>
-        <a href="#materials">Study Materials</a>
-        <a href="#learning">Learning</a>
-    </nav>
+<header class="site-header">
+<h1>Learn Chinese with Leo</h1>
+<p>免费中文学习资源 · Free Chinese Learning Resources</p>
 </header>
-
-<section class="hero">
-    <h1>Learn Chinese with Leo</h1>
-    <p class="chinese-title">和 Leo 一起学中文</p>
-    <p class="intro">
-        Learn Chinese through real-life stories and everyday conversations.
-    </p>
-</section>
 
 <main>
 
-    <!-- Episode 01 -->
-    <section class="container" id="episode">
+<section class="panel">
+<p class="eyebrow">Episode 01</p>
+<h2 class="course-title">开店前的一天</h2>
+<p class="course-desc">A Day Before Opening the Coffee Shop</p>
+<p class="course-desc" style="margin-top:10px">跟着莱奥在沈阳的一天，学习真实生活中的中文表达。你可以听每一句对话、查看拼音，也可以下载配套学习资料，按照自己的节奏练习。</p>
+<div class="course-meta">
+<span>13 个生活场景</span>
+<span>285 句对话</span>
+<span>逐句音频</span>
+<span>5 份免费资料</span>
+</div>
+</section>
 
-        <div class="episode-card">
+<section class="panel" id="materials">
+<h2>免费学习资料</h2>
+<p class="section-intro">五份配套资料，免费下载。无需注册或登录。</p>
+<div class="material-list">
 
-            <div class="episode-label">EPISODE 01</div>
+<div class="material-item">
+<div class="material-name">01 · 剧本文稿<small>Complete Script</small></div>
+<a href="materials/01_%E5%89%A7%E6%9C%AC%E6%96%87%E7%A8%BF.pdf" download>下载 PDF ↓</a>
+</div>
 
-            <h3>开店前的一天</h3>
+<div class="material-item">
+<div class="material-name">02 · 重点生词表<small>Vocabulary List</small></div>
+<a href="materials/02_%E9%87%8D%E7%82%B9%E7%94%9F%E8%AF%8D%E8%A1%A8.pdf" download>下载 PDF ↓</a>
+</div>
 
-            <p class="episode-description">
-                Leo 来到中国沈阳，准备开一家自己的咖啡店。
-                跟随 Leo 的一天，学习 HSK 1 基础词汇、日常生活表达和简单中文对话。
-            </p>
+<div class="material-item">
+<div class="material-name">03 · 本集语法要点<small>Grammar Notes</small></div>
+<a href="materials/03_%E6%9C%AC%E9%9B%86%E8%AF%AD%E6%B3%95%E8%A6%81%E7%82%B9.pdf" download>下载 PDF ↓</a>
+</div>
 
-            <div class="video-placeholder">
-                <div>
-                    <div>EPISODE 01</div>
-                    <div>视频发布后将在这里播放</div>
-                    <div>Video will appear here after publication</div>
-                </div>
-            </div>
+<div class="material-item">
+<div class="material-name">04 · 阅读理解：小故事<small>Reading Comprehension</small></div>
+<a href="materials/04_%E9%98%85%E8%AF%BB%E7%90%86%E8%A7%A3_%E5%B0%8F%E6%95%85%E4%BA%8B.pdf" download>下载 PDF ↓</a>
+</div>
 
-            <p class="learning-note">
-                <strong>本集学习内容：</strong>
-                HSK 1 基础词汇 · 日常生活表达 · 慢速中文对话
-            </p>
+<div class="material-item">
+<div class="material-name">05 · 课后练习与参考答案<small>Exercises &amp; Answers</small></div>
+<a href="materials/05_%E8%AF%BE%E5%90%8E%E7%BB%83%E4%B9%A0%2B%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf" download>下载 PDF ↓</a>
+</div>
 
-        </div>
+</div>
+</section>
 
-    </section>
+<section class="panel" id="video">
+<h2>本集视频</h2>
+<div class="video-placeholder">
+<div>
+<strong>视频即将上线</strong>
+<p class="video-note">YouTube 视频发布后，我们会在这里添加播放窗口。</p>
+</div>
+</div>
+<p class="video-actions"><a href="#learning">从第一句开始学习 ↓</a></p>
+</section>
 
+<section id="learning">
+<div class="learning-intro">
+<p class="eyebrow">Learn sentence by sentence</p>
+<h2>逐句学习</h2>
+<p>点击每句话下方的播放按钮，听中文原声。可以随时显示或隐藏拼音，也可以调整播放速度。</p>
+</div>
 
-    <!-- Free Study Materials -->
-    <section class="container" id="materials">
+<div class="panel" style="padding-top:15px;padding-bottom:13px">
+<div class="learning-toolbar">
+<button id="pinyin-toggle" class="active" onclick="togglePinyin()">隐藏拼音</button>
+<button onclick="setSpeed(0.75)">0.75× 慢速</button>
+<button class="active" onclick="setSpeed(1)">1× 正常速度</button>
+</div>
 
-        <h2 class="section-title">Free Study Materials</h2>
+<nav class="scene-nav" aria-label="场景导航">
+<a href="#scene-1">场景 1</a>
+<a href="#scene-2">场景 2</a>
+<a href="#scene-3">场景 3</a>
+<a href="#scene-4">场景 4</a>
+<a href="#scene-5">场景 5</a>
+<a href="#scene-6">场景 6</a>
+<a href="#scene-7">场景 7</a>
+<a href="#scene-8">场景 8</a>
+<a href="#scene-9">场景 9</a>
+<a href="#scene-10">场景 10</a>
+<a href="#scene-11">场景 11</a>
+<a href="#scene-12">场景 12</a>
+<a href="#scene-13">场景 13</a>
+</nav>
+</div>
 
-        <p class="section-intro">
-            免费学习资料，帮助你理解、复习和练习本集内容。
-        </p>
+<div id="lesson-content">
 
-        <div class="materials">
+<div class="scene" id="scene-1">
+<h2>场景 1：家里・早上｜和妈妈打电话</h2>
 
-            <div class="material-item">
-                <div class="material-info">
-                    <h3>01 · 剧本文稿</h3>
-                    <p>完整对白、拼音和句子编号</p>
-                </div>
-                <a class="download-link"
-                   href="materials/01_%E5%89%A7%E6%9C%AC%E6%96%87%E7%A8%BF.pdf"
-                   target="_blank" rel="noopener">
-                    下载 PDF
-                </a>
-            </div>
+<div class="sentence">
+<div class="speaker">1：妈妈</div>
+<div class="chinese">莱奥，你起床了吗？</div>
+<div class="pinyin">Lái ào，nǐ qǐ chuáng le ma？</div>
+<button class="play-button" onclick="playAudio(1)">▶</button>
+</div>
+<div class="sentence">
+<div class="speaker">2：莱奥</div>
+<div class="chinese">妈妈，我起床了。</div>
+<div class="pinyin">mā ma，wǒ qǐ chuáng le。</div>
+<button class="play-button" onclick="playAudio(2)">▶</button>
+</div>
+<div class="sentence">
+<div class="speaker">3：妈妈</div>
+<div class="chinese">早上几点起的？</div>
+<div class="pinyin">zǎo shang jǐ diǎn qǐ de？</div>
+<button class="play-button" onclick="playAudio(3)">▶</button>
+</div>
+<div class="sentence">
+<div class="speaker">4：莱奥</div>
+<div class="chinese">六点。今天早上六点。</div>
+<div class="pinyin">liù diǎn。jīn tiān zǎo shang liù diǎn。</div>
+<button class="play-button" onclick="playAudio(4)">▶</button>
+</div>
+<div class="sentence">
+<div class="speaker">5：妈妈</div>
+<div class="chinese">今天忙吗？</div>
+<div class="pinyin">jīn tiān máng ma？</div>
+<button class="play-button" onclick="playAudio(5)">▶</button>
+</div>
+<div class="sentence">
+<div class="speaker">6：莱奥</div>
+<div class="chinese">很忙。今天事情很多。</div>
+<div class="pinyin">hěn máng。jīn tiān shì qing hěn duō。</div>
+<button class="play-button" onclick="playAudio(6)">▶</button>
+</div>
+<div class="sentence">
+<div class="speaker">7：妈妈</div>
+<div class="chinese">今天星期几？</div>
+<div class="pinyin">jīn tiān xīng qī jǐ？</div>
+<button class="play-button" onclick="playAudio(7)">▶</button>
+</div>
+<div class="sentence">
+<div class="speaker">8：莱奥</div>
+<div class="chinese">星期六。</div>
+<div class="pinyin">xīng qī liù。</div>
+<button class="play-button" onclick="playAudio(8)">▶</button>
+</div>
+<div class="sentence">
+<div class="speaker">9：妈妈</div>
+<div class="chinese">你有什么计划？</div>
+<div class="pinyin">nǐ yǒu shén me jì huà？</div>
+<button class="play-button" onclick="playAudio(9)">▶</button>
+</div>
+<div class="sentence">
+<div class="speaker">10：莱奥</div>
+<div class="chinese">妈妈，我告诉你，我有一个想法。</div>
+<div class="pinyin">mā ma，wǒ gào su nǐ，wǒ yǒu yí gè xiǎng fǎ。</div>
+<button class="play-button" onclick="playAudio(10)">▶</button>
+</div>
+<div class="sentence">
+<div class="speaker">11：妈妈</div>
+<div class="chinese">什么想法？</div>
+<div class="pinyin">shén me xiǎng fǎ？</div>
+<button class="play-button" onclick="playAudio(11)">▶</button>
+</div>
+<div class="sentence">
+<div class="speaker">12：莱奥</div>
+<div class="chinese">我想开一个咖啡店。</div>
+<div class="pinyin">wǒ xiǎng kāi yí gè kā fēi diàn。</div>
+<button class="play-button" onclick="playAudio(12)">▶</button>
+</div>
+<div class="sentence">
+<div class="speaker">13：妈妈</div>
+<div class="chinese">好事情。希望你顺利。</div>
+<div class="pinyin">hǎo shì qing。xī wàng nǐ shùn lì。</div>
+<button class="play-button" onclick="playAudio(13)">▶</button>
+</div>
+<div class="sentence">
+<div class="speaker">14：莱奥</div>
+<div class="chinese">谢谢妈妈。我很开心。</div>
+<div class="pinyin">xiè xie mā ma。wǒ hěn kāi xīn。</div>
+<button class="play-button" onclick="playAudio(14)">▶</button>
+</div>
+<div class="sentence">
+<div class="speaker">15：妈妈</div>
+<div class="chinese">你爸爸明天的飞机到沈阳。</div>
+<div class="pinyin">nǐ bà ba míng tiān de fēi jī dào Shěn yáng。</div>
+<button class="play-button" onclick="playAudio(15)">▶</button>
+</div>
+<div class="sentence">
+<div class="speaker">16：莱奥</div>
+<div class="chinese">爸爸明天到沈阳？</div>
+<div class="pinyin">bà ba míng tiān dào Shěn yáng？</div>
+<button class="play-button" onclick="playAudio(16)">▶</button>
+</div>
+<div class="sentence">
+<div class="speaker">17：妈妈</div>
+<div class="chinese">对。明天下午到。</div>
+<div class="pinyin">duì。míng tiān xià wǔ dào。</div>
+<button class="play-button" onclick="playAudio(17)">▶</button>
+</div>
+<div class="sentence">
+<div class="speaker">18：妈妈</div>
+<div class="chinese">好。你去忙吧。</div>
+<div class="pinyin">hǎo。nǐ qù máng ba。</div>
+<button class="play-button" onclick="playAudio(18)">▶</button>
+</div>
+<div class="sentence">
+<div class="speaker">19：莱奥</div>
+<div class="chinese">好。妈妈，再见。</div>
+<div class="pinyin">hǎo。mā ma，zài jiàn。</div>
+<button class="play-button" onclick="playAudio(19)">▶</button>
+</div>
+<div class="sentence">
+<div class="speaker">20：妈妈</div>
+<div class="chinese">再见。</div>
+<div class="pinyin">zài jiàn。</div>
+<button class="play-button" onclick="playAudio(20)">▶</button>
+</div>
+</div>
 
-            <div class="material-item">
-                <div class="material-info">
-                    <h3>02 · 重点生词表</h3>
-                    <p>本集重点词汇和学习内容</p>
-                </div>
-                <a class="download-link"
-                   href="materials/02_%E9%87%8D%E7%82%B9%E7%94%9F%E8%AF%8D%E8%A1%A8.pdf"
-                   target="_blank" rel="noopener">
-                    下载 PDF
-                </a>
-            </div>
-
-            <div class="material-item">
-                <div class="material-info">
-                    <h3>03 · 本集语法要点</h3>
-                    <p>重要语法结构和使用说明</p>
-                </div>
-                <a class="download-link"
-                   href="materials/03_%E6%9C%AC%E9%9B%86%E8%AF%AD%E6%B3%95%E8%A6%81%E7%82%B9.pdf"
-                   target="_blank" rel="noopener">
-                    下载 PDF
-                </a>
-            </div>
-
-            <div class="material-item">
-                <div class="material-info">
-                    <h3>04 · 阅读理解小故事</h3>
-                    <p>通过阅读复习本集内容</p>
-                </div>
-                <a class="download-link"
-                   href="materials/04_%E9%98%85%E8%AF%BB%E7%90%86%E8%A7%A3_%E5%B0%8F%E6%95%85%E4%BA%8B.pdf"
-                   target="_blank" rel="noopener">
-                    下载 PDF
-                </a>
-            </div>
-
-            <div class="material-item">
-                <div class="material-info">
-                    <h3>05 · 课后练习与参考答案</h3>
-                    <p>练习并检查自己的学习成果</p>
-                </div>
-                <a class="download-link"
-                   href="materials/05_%E8%AF%BE%E5%90%8E%E7%BB%83%E4%B9%A0%2B%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf"
-                   target="_blank" rel="noopener">
-                    下载 PDF
-                </a>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- Sentence-by-Sentence Learning -->
-    <section class="container" id="learning">
-
-        <h2 class="section-title">Sentence-by-Sentence Learning</h2>
-
-        <p class="section-intro">
-            逐句学习本集中文对话，听发音、看拼音，按照自己的节奏练习。
-        </p>
-
-        <div class="learning-card">
-
-            <h3>逐句学习 · Episode 01</h3>
-
-            <p>
-                Listen to each sentence, follow the pronunciation,
-                and practice Chinese one sentence at a time.
-            </p>
-
-            <a class="learning-link" href="lesson.html">
-                开始逐句学习
-            </a>
-
-        </div>
-
-    </section>
-
+<div id="generated-scenes"></div>
+</div>
+</section>
 </main>
 
-<footer>
-    <p>Learn Chinese with Leo · 和 Leo 一起学中文</p>
-    <p>Learn Chinese through stories and everyday life.</p>
-    <p>Free learning resources for Chinese learners.</p>
-</footer>
+<footer>Learn Chinese with Leo · 免费学习，随时开始。</footer>
+
+<script>
+const scenes = [
+{
+title: "场景 2 早餐店・早上｜买早饭",
+lines: [
+["莱奥","你好。有包子吗？","nǐ hǎo。yǒu bāo zi ma？"],
+["店员","有。包子和粥都有。","yǒu。bāo zi hé zhōu dōu yǒu。"],
+["莱奥","包子多少钱一个？","bāo zi duō shao qián yí gè？"],
+["店员","两块钱一个。","liǎng kuài qián yí gè。"],
+["莱奥","不贵。我要两个包子。","bù guì。wǒ yào liǎng gè bāo zi。"],
+["店员","还要别的吗？","hái yào bié de ma？"],
+["莱奥","有鸡蛋吗？","yǒu jī dàn ma？"],
+["店员","有。一块五一个。","yǒu。yí kuài wǔ yí gè。"],
+["莱奥","好，要一个鸡蛋。","hǎo，yào yí gè jī dàn。"],
+["店员","要牛奶吗？还有面包。","yào niú nǎi ma？hái yǒu miàn bāo。"],
+["莱奥","面包贵不贵？","miàn bāo guì bù guì？"],
+["店员","不贵，很便宜。","bù guì，hěn pián yi。"],
+["莱奥","好。一个面包，一杯牛奶。","hǎo。yí gè miàn bāo，yí bēi niú nǎi。"],
+["店员","粥也很好吃，要吗？","zhōu yě hěn hǎo chī，yào ma？"],
+["莱奥","好，一碗粥。一共多少钱？","hǎo，yí wǎn zhōu。yí gòng duō shao qián？"],
+["店员","一共十二块。","yí gòng shí èr kuài。"],
+["莱奥","给你二十。","gěi nǐ èr shí。"],
+["店员","找你八块。","zhǎo nǐ bā kuài。"],
+["莱奥","你们几点开门？","nǐ men jǐ diǎn kāi mén？"],
+["店员","六点开门，九点关门。","liù diǎn kāi mén，jiǔ diǎn guān mén。"],
+["莱奥","我七点来的。","wǒ qī diǎn lái de。"],
+["店员","早上人不多，人很少。","zǎo shang rén bù duō，rén hěn shǎo。"],
+["莱奥","这个水冷吗？","zhè ge shuǐ lěng ma？"],
+["店员","不冷。水是热的。","bù lěng。shuǐ shì rè de。"],
+["莱奥","好。谢谢。","hǎo。xiè xie。"],
+["店员","不客气。","bú kè qi。"]
+]
+},
+{
+title: "场景 3 路边・上午｜坐出租车去中介",
+lines: [
+["司机","你好。去哪里？","nǐ hǎo。qù nǎ lǐ？"],
+["莱奥","你好。我去房产中介。","nǐ hǎo。wǒ qù fáng chǎn zhōng jiè。"],
+["司机","哪一个？这个地方有点远。","nǎ yí gè？zhè ge dì fang yǒu diǎn yuǎn。"],
+["莱奥","中山路的那个。","Zhōng shān lù de nà ge。"],
+["司机","好，我知道这个地方。","hǎo，wǒ zhī dào zhè ge dì fang。"],
+["莱奥","要几分钟到？","yào jǐ fēn zhōng dào？"],
+["司机","二十分钟。","èr shí fēn zhōng。"],
+["莱奥","远不远？","yuǎn bù yuǎn？"],
+["司机","不远。很近。","bù yuǎn。hěn jìn。"],
+["莱奥","这条街车多吗？","zhè tiáo jiē chē duō ma？"],
+["司机","不多。这条街车少。","bù duō。zhè tiáo jiē chē shǎo。"],
+["莱奥","沈阳这个城市很大。","Shěn yáng zhè ge chéng shì hěn dà。"],
+["司机","对。这个城市很大，车很多。","duì。zhè ge chéng shì hěn dà，chē hěn duō。"],
+["莱奥","我坐出租车，很方便。","wǒ zuò chū zū chē，hěn fāng biàn。"],
+["司机","是。到了。","shì。dào le。"],
+["莱奥","多少钱？","duō shao qián？"],
+["司机","二十五块。","èr shí wǔ kuài。"],
+["莱奥","给你三十。","gěi nǐ sān shí。"],
+["司机","手机付钱可以吗？","shǒu jī fù qián kě yǐ ma？"],
+["莱奥","当然可以，我付给你。谢谢！","dāng rán kě yǐ，wǒ fù gěi nǐ。xiè xie！"],
+["司机","不客气。","bú kè qi。"]
+]
+},
+{
+title: "场景 4 街上・上午｜找不到地方，问路",
+lines: [
+["莱奥","请问，房产中介在哪儿？","qǐng wèn，fáng chǎn zhōng jiè zài nǎr？"],
+["路人","在前面。","zài qián miàn。"],
+["莱奥","这儿离那儿远吗？","zhèr lí nàr yuǎn ma？"],
+["路人","不远。走三分钟。","bù yuǎn。zǒu sān fēn zhōng。"],
+["莱奥","怎么走？","zěn me zǒu？"],
+["路人","一直往前走。","yì zhí wǎng qián zǒu。"],
+["莱奥","有路口吗？","yǒu lù kǒu ma？"],
+["路人","有。你看见前面那个商店了吗？","yǒu。nǐ kàn jiàn qián miàn nà ge shāng diàn le ma？"],
+["莱奥","看见了。","kàn jiàn le。"],
+["路人","中介在商店右边。","zhōng jiè zài shāng diàn yòu biān。"],
+["莱奥","右边？是左边那个门吗？","yòu biān？shì zuǒ biān nà ge mén ma？"],
+["路人","不是。右边。","bú shì。yòu biān。"],
+["莱奥","这儿容易找吗？","zhèr róng yì zhǎo ma？"],
+["路人","容易，不难。","róng yì，bù nán。"],
+["莱奥","商店后面有路吗？","shāng diàn hòu miàn yǒu lù ma？"],
+["路人","有。从后面走也可以。","yǒu。cóng hòu miàn zǒu yě kě yǐ。"],
+["莱奥","好。谢谢你。","hǎo。xiè xie nǐ。"],
+["路人","不客气。","bú kè qi。"]
+]
+},
+{
+title: "场景 5 店铺・上午｜中介带看店铺",
+lines: [
+["中介","这就是我说的店铺。","zhè jiù shì wǒ shuō de diàn pù。"],
+["莱奥","店铺大吗？","diàn pù dà ma？"],
+["中介","不大。有一点小。","bù dà。yǒu yì diǎn xiǎo。"],
+["莱奥","我想看看里面。","wǒ xiǎng kàn kan lǐ miàn。"],
+["中介","好。我们进去。","hǎo。wǒ men jìn qù。"],
+["莱奥","里面很干净。","lǐ miàn hěn gān jìng。"],
+["中介","对。里面很干净。","duì。lǐ miàn hěn gān jìng。"],
+["莱奥","有几个房间？","yǒu jǐ gè fáng jiān？"],
+["中介","两个房间。","liǎng gè fáng jiān。"],
+["莱奥","窗户大吗？","chuāng hu dà ma？"],
+["中介","窗户很大。","chuāng hu hěn dà。"],
+["莱奥","门在哪儿？","mén zài nǎr？"],
+["中介","门在前面。","mén zài qián miàn。"],
+["莱奥","墙是什么颜色？","qiáng shì shén me yán sè？"],
+["中介","墙是白的。","qiáng shì bái de。"],
+["莱奥","这个灯新吗？","zhè ge dēng xīn ma？"],
+["中介","不太新。","bù tài xīn。"],
+["莱奥","外面人多吗？","wài miàn rén duō ma？"],
+["中介","多。附近有一个医院，很多医生在这里。","duō。fù jìn yǒu yí gè yī yuàn，hěn duō yī shēng zài zhè lǐ。"],
+["莱奥","医生也喝咖啡吗？","yī shēng yě hē kā fēi ma？"],
+["中介","喝。他们喜欢咖啡。","hē。tā men xǐ huan kā fēi。"],
+["莱奥","这儿可以坐吗？","zhèr kě yǐ zuò ma？"],
+["中介","可以。这里可以坐三个人。","kě yǐ。zhè lǐ kě yǐ zuò sān gè rén。"],
+["莱奥","还要装修吗？","hái yào zhuāng xiū ma？"],
+["中介","要装修。","yào zhuāng xiū。"],
+["莱奥","还要别的东西吗？","hái yào bié de dōng xi ma？"],
+["中介","没有了。","méi yǒu le。"],
+["莱奥","租金一个月多少钱？","zū jīn yí gè yuè duō shao qián？"],
+["中介","一个月两千。","yí gè yuè liǎng qiān。"],
+["莱奥","两千？好。我想想。","liǎng qiān？hǎo。wǒ xiǎng xiang。"]
+]
+},
+{
+title: "场景 6 文具店・上午｜认识老板李波",
+lines: [
+["莱奥","请问，你是这里的老板吗？","qǐng wèn，nǐ shì zhè lǐ de lǎo bǎn ma？"],
+["李波","是。我叫李波。你叫什么名字？","shì。wǒ jiào Lǐ Bō。nǐ jiào shén me míng zi？"],
+["莱奥","我叫莱奥。很高兴认识你。","wǒ jiào Lái ào。hěn gāo xìng rèn shi nǐ。"],
+["李波","我也很高兴。你来沈阳做什么？","wǒ yě hěn gāo xìng。nǐ lái Shěn yáng zuò shén me？"],
+["莱奥","我想开咖啡店，就在旁边。","wǒ xiǎng kāi kā fēi diàn，jiù zài páng biān。"],
+["李波","好。你需要什么？","hǎo。nǐ xū yào shén me？"],
+["莱奥","我需要一个本子，一支笔。","wǒ xū yào yí gè běn zi，yì zhī bǐ。"],
+["李波","好。我这里书、本子、笔都有。","hǎo。wǒ zhè lǐ shū、běn zi、bǐ dōu yǒu。"],
+["莱奥","多少钱？","duō shao qián？"],
+["李波","本子五块，笔三块。","běn zi wǔ kuài，bǐ sān kuài。"],
+["莱奥","给你十块。","gěi nǐ shí kuài。"],
+["李波","好。请问，你认识装修师傅吗？","hǎo。qǐng wèn，nǐ rèn shi zhuāng xiū shī fu ma？"],
+["莱奥","不认识。你帮助我，可以吗？","bù rèn shi。nǐ bāng zhù wǒ，kě yǐ ma？"],
+["李波","可以。我给你他的电话。","kě yǐ。wǒ gěi nǐ tā de diàn huà。"],
+["莱奥","太好了。谢谢你。","tài hǎo le。xiè xie nǐ。"],
+["李波","我把电话写在这张纸上。","wǒ bǎ diàn huà xiě zài zhè zhāng zhǐ shàng。"],
+["莱奥","好。","hǎo。"],
+["李波","附近有一个学校。很多老师和学生来我这里。","fù jìn yǒu yí gè xué xiào。hěn duō lǎo shī hé xué sheng lái wǒ zhè lǐ。"],
+["莱奥","真的？","zhēn de？"],
+["李波","他们是我的朋友。","tā men shì wǒ de péng you。"],
+["莱奥","以后他们可以来我的店。","yǐ hòu tā men kě yǐ lái wǒ de diàn。"],
+["李波","好。需要帮助就找我。","hǎo。xū yào bāng zhù jiù zhǎo wǒ。"]
+]
+},
+{
+title: "场景 7 超市・下午｜买东西，遇见房东阿姨",
+lines: [
+["莱奥","这个杯子多少钱？","zhè ge bēi zi duō shao qián？"],
+["店员","十五块。","shí wǔ kuài。"],
+["莱奥","这个水果好看。","zhè ge shuǐ guǒ hǎo kàn。"],
+["店员","很漂亮，也很好吃。","hěn piào liang，yě hěn hǎo chī。"],
+["莱奥","好，我买这个。","hǎo，wǒ mǎi zhè ge。"],
+["店员","还要别的东西吗？","hái yào bié de dōng xi ma？"],
+["莱奥","不要了。几点了？","bú yào le。jǐ diǎn le？"],
+["店员","下午四点。","xià wǔ sì diǎn。"],
+["阿姨","你是想租文具店旁边的房子吗？","nǐ shì xiǎng zū wén jù diàn páng biān de fáng zi ma？"],
+["莱奥","是的，您怎么知道的？","shì de，nín zěn me zhī dào de？"],
+["阿姨","我上午看见你和中介了，我是房东。","wǒ shàng wǔ kàn jiàn nǐ hé zhōng jiè le，wǒ shì fáng dōng。"],
+["莱奥","啊，这样呀。阿姨您好。","a，zhè yàng ya。ā yí nín hǎo。"],
+["阿姨","你好，看我的小狗怎么样？","nǐ hǎo，kàn wǒ de xiǎo gǒu zěn me yàng？"],
+["莱奥","这只狗真好看。","zhè zhī gǒu zhēn hǎo kàn。"],
+["阿姨","它很喜欢你。","tā hěn xǐ huan nǐ。"],
+["莱奥","你家里有猫吗？","nǐ jiā lǐ yǒu māo ma？"],
+["阿姨","有。一只猫。","yǒu。yì zhī māo。"],
+["莱奥","昨天下午我看见你了。","zuó tiān xià wǔ wǒ kàn jiàn nǐ le。"],
+["阿姨","是吗？我昨天下午在这里。","shì ma？wǒ zuó tiān xià wǔ zài zhè lǐ。"],
+["阿姨","今天很热。","jīn tiān hěn rè。"],
+["莱奥","对，很热。","duì，hěn rè。"],
+["阿姨","我的儿子和女儿在南方。","wǒ de ér zi hé nǚ ér zài nán fāng。"],
+["莱奥","他们不在沈阳吗？","tā men bú zài Shěn yáng ma？"],
+["阿姨","不在。房子空着，所以我租给你。","bú zài。fáng zi kōng zhe，suǒ yǐ wǒ zū gěi nǐ。"],
+["莱奥","谢谢阿姨。","xiè xie ā yí。"]
+]
+},
+{
+title: "场景 8 店铺・下午｜和装修师傅商量",
+lines: [
+["师傅","你好。我是装修师傅。","nǐ hǎo。wǒ shì zhuāng xiū shī fu。"],
+["莱奥","你好。材料送来了吗？","nǐ hǎo。cái liào sòng lái le ma？"],
+["师傅","送来了。在这里。","sòng lái le。zài zhè lǐ。"],
+["莱奥","放在桌子上。","fàng zài zhuō zi shàng。"],
+["师傅","好。要做什么？","hǎo。yào zuò shén me？"],
+["莱奥","两个桌子，八个椅子。","liǎng gè zhuō zi，bā gè yǐ zi。"],
+["师傅","好。时间要三天。","hǎo。shí jiān yào sān tiān。"],
+["莱奥","能快一点吗？","néng kuài yì diǎn ma？"],
+["师傅","不能太快。","bù néng tài kuài。"],
+["莱奥","慢一点也可以。","màn yì diǎn yě kě yǐ。"],
+["师傅","好，我明白了。","hǎo，wǒ míng bai le。"],
+["莱奥","这个怎么用？","zhè ge zěn me yòng？"],
+["师傅","这样用。你明白吗？","zhè yàng yòng。nǐ míng bai ma？"],
+["莱奥","明白。","míng bai。"],
+["莱奥","钱什么时候给你？","qián shén me shí hou gěi nǐ？"],
+["师傅","做完了给。","zuò wán le gěi。"],
+["莱奥","可以。","kě yǐ。"],
+["师傅","椅子放在哪里？","yǐ zi fàng zài nǎ lǐ？"],
+["莱奥","放在桌子下面。","fàng zài zhuō zi xià miàn。"],
+["师傅","好。","hǎo。"],
+["莱奥","谢谢你。","xiè xie nǐ。"],
+["师傅","不客气。","bú kè qi。"]
+]
+},
+{
+title: "场景 9 店里・下午｜给大伟打电话",
+lines: [
+["大伟","喂，你好。","wèi，nǐ hǎo。"],
+["莱奥","大伟，是我，莱奥。","Dà Wěi，shì wǒ，Lái ào。"],
+["大伟","莱奥！你好。","Lái ào！nǐ hǎo。"],
+["莱奥","我想请你帮忙。","wǒ xiǎng qǐng nǐ bāng máng。"],
+["大伟","什么事？","shén me shì？"],
+["莱奥","我要找一个会做咖啡的人。","wǒ yào zhǎo yí gè huì zuò kā fēi de rén。"],
+["大伟","好。我认识一个人，她会做咖啡。","hǎo。wǒ rèn shi yí gè rén，tā huì zuò kā fēi。"],
+["莱奥","太好了。","tài hǎo le。"],
+["大伟","你想问她什么？","nǐ xiǎng wèn tā shén me？"],
+["莱奥","我想问她有没有工作。","wǒ xiǎng wèn tā yǒu méi yǒu gōng zuò。"],
+["大伟","她有工作，但是她想换一个地方。","tā yǒu gōng zuò，dàn shì tā xiǎng huàn yí gè dì fang。"],
+["莱奥","她合适吗？","tā hé shì ma？"],
+["大伟","合适。她是我的朋友，很好的人。","hé shì。tā shì wǒ de péng you，hěn hǎo de rén。"],
+["莱奥","我什么时候可以见她？","wǒ shén me shí hou kě yǐ jiàn tā？"],
+["大伟","我问一下。你等我电话。我现在在附近，一会儿去你的店里。","wǒ wèn yí xià。nǐ děng wǒ diàn huà。wǒ xiàn zài zài fù jìn，yí huìr qù nǐ de diàn lǐ。"],
+["莱奥","好。我等你电话。","hǎo。wǒ děng nǐ diàn huà。"],
+["大伟","好。","hǎo。"],
+["莱奥","谢谢你帮忙。","xiè xie nǐ bāng máng。"],
+["大伟","好。不客气。","hǎo。bú kè qi。"]
+]
+},
+{
+title: "场景 10 店里・傍晚｜大伟来了",
+lines: [
+["大伟","莱奥，我来了。","Lái ào，wǒ lái le。"],
+["莱奥","快进来，坐。外面有点冷。","kuài jìn lái，zuò。wài miàn yǒu diǎn lěng。"],
+["大伟","这个店铺不错。","zhè ge diàn pù bú cuò。"],
+["莱奥","谢谢。你要水吗？","xiè xie。nǐ yào shuǐ ma？"],
+["大伟","好。","hǎo。"],
+["莱奥","那个人是谁？","nà ge rén shì shuí？"],
+["大伟","她叫小琳。","tā jiào Xiǎo Lín。"],
+["莱奥","她怎么来？","tā zěn me lái？"],
+["大伟","她坐车来。今天她有事来不了，明天早上十点过来。","tā zuò chē lái。jīn tiān tā yǒu shì lái bù liǎo，míng tiān zǎo shang shí diǎn guò lái。"],
+["莱奥","好，那我明天等她。","hǎo，nà wǒ míng tiān děng tā。"],
+["大伟","冬天沈阳下雨吗？","dōng tiān Shěn yáng xià yǔ ma？"],
+["莱奥","下雨。冬天还下雪，雪很大。","xià yǔ。dōng tiān hái xià xuě，xuě hěn dà。"],
+["大伟","我不喜欢雪。","wǒ bù xǐ huan xuě。"],
+["莱奥","我也不喜欢。","wǒ yě bù xǐ huan。"],
+["大伟","那你要开店，冬天人少吗？","nà nǐ yào kāi diàn，dōng tiān rén shǎo ma？"],
+["莱奥","冬天人少，夏天人多。","dōng tiān rén shǎo，xià tiān rén duō。"],
+["大伟","好。我帮你。","hǎo。wǒ bāng nǐ。"],
+["莱奥","谢谢。","xiè xie。"]
+]
+},
+{
+title: "场景 11 街上・傍晚｜两个人散步",
+lines: [
+["莱奥","今天太累了。","jīn tiān tài lèi le。"],
+["大伟","今天走了很多路。","jīn tiān zǒu le hěn duō lù。"],
+["莱奥","对，我的脚很累。","duì，wǒ de jiǎo hěn lèi。"],
+["大伟","晚上外面人很多。","wǎn shang wài miàn rén hěn duō。"],
+["莱奥","你看，那个人在跑步。","nǐ kàn，nà ge rén zài pǎo bù。"],
+["大伟","他跑得很快。","tā pǎo de hěn kuài。"],
+["莱奥","你不是也喜欢跑步吗？","nǐ bú shì yě xǐ huan pǎo bù ma？"],
+["大伟","是的，不过最近在学唱歌。","shì de，bú guò zuì jìn zài xué chàng gē。"],
+["莱奥","唱歌好呀，哪天我们一起去。","chàng gē hǎo ya，nǎ tiān wǒ men yì qǐ qù。"],
+["大伟","你不用学，唱的已经很好了。","nǐ bú yòng xué，chàng de yǐ jīng hěn hǎo le。"],
+["莱奥","明天我爸爸到沈阳。","míng tiān wǒ bà ba dào Shěn yáng。"],
+["大伟","那你很忙呀，小琳明天还要见。","nà nǐ hěn máng ya，Xiǎo Lín míng tiān hái yào jiàn。"],
+["莱奥","是的。没时间唱歌了。","shì de。méi shí jiān chàng gē le。"],
+["大伟","哈哈，忙完吧，我先回家了。","hā ha，máng wán ba，wǒ xiān huí jiā le。"],
+["莱奥","再见！","zài jiàn！"]
+]
+},
+{
+title: "场景 12 饭馆・晚上｜吃晚饭",
+lines: [
+["服务员","你好。几个人？","nǐ hǎo。jǐ gè rén？"],
+["莱奥","一个人。我的朋友回家了。","yí gè rén。wǒ de péng you huí jiā le。"],
+["服务员","请坐。要吃什么？","qǐng zuò。yào chī shén me？"],
+["莱奥","有米饭吗？","yǒu mǐ fàn ma？"],
+["服务员","有。","yǒu。"],
+["莱奥","我要一个米饭，一个菜。","wǒ yào yí gè mǐ fàn，yí gè cài。"],
+["服务员","要什么菜？","yào shén me cài？"],
+["莱奥","这个菜好吃吗？","zhè ge cài hǎo chī ma？"],
+["服务员","味道很好。","wèi dào hěn hǎo。"],
+["莱奥","好，就要这个。还要一杯水。","hǎo，jiù yào zhè ge。hái yào yì bēi shuǐ。"],
+["服务员","要喝别的吗？","yào hē bié de ma？"],
+["莱奥","不要了。谢谢。","bú yào le。xiè xie。"],
+["服务员","好，请等一会儿。","hǎo，qǐng děng yí huìr。"],
+["莱奥","吃好了。我饱了。","chī hǎo le。wǒ bǎo le。"],
+["服务员","味道怎么样？","wèi dào zěn me yàng？"],
+["莱奥","很好吃。","hěn hǎo chī。"],
+["莱奥","一共多少钱？","yí gòng duō shao qián？"],
+["服务员","三十块。","sān shí kuài。"],
+["莱奥","给你五十。","gěi nǐ wǔ shí。"],
+["服务员","对不起，请等一下。","duì bu qǐ，qǐng děng yí xià。"],
+["莱奥","没关系。","méi guān xi。"],
+["服务员","这是找你的钱。","zhè shì zhǎo nǐ de qián。"],
+["莱奥","谢谢。","xiè xie。"],
+["服务员","不客气。","bú kè qi。"]
+]
+},
+{
+title: "场景 13 家里・晚上｜和妈妈视频",
+lines: [
+["妈妈","莱奥，你在家吗？","Lái ào，nǐ zài jiā ma？"],
+["莱奥","在。我在家。","zài。wǒ zài jiā。"],
+["妈妈","你住在哪儿？","nǐ zhù zài nǎr？"],
+["莱奥","我住在一个小房子里。我要住一年。","wǒ zhù zài yí gè xiǎo fáng zi lǐ。wǒ yào zhù yì nián。"],
+["妈妈","房子好吗？","fáng zi hǎo ma？"],
+["莱奥","好。有一个电脑，还有一个电视。","hǎo。yǒu yí gè diàn nǎo，hái yǒu yí gè diàn shì。"],
+["妈妈","你的衣服够吗？","nǐ de yī fu gòu ma？"],
+["莱奥","够。这里很冷，我买了两件衣服。","gòu。zhè lǐ hěn lěng，wǒ mǎi le liǎng jiàn yī fu。"],
+["妈妈","你什么时候睡觉？","nǐ shén me shí hou shuì jiào？"],
+["莱奥","十一点。","shí yī diǎn。"],
+["妈妈","太晚了。","tài wǎn le。"],
+["莱奥","我知道。我都很早起床。","wǒ zhī dào。wǒ dōu hěn zǎo qǐ chuáng。"],
+["妈妈","你要休息，不要太晚。","nǐ yào xiū xi，bú yào tài wǎn。"],
+["莱奥","好。","hǎo。"],
+["妈妈","你学习中文吗？","nǐ xué xí zhōng wén ma？"],
+["莱奥","学习。我每天读、听、写。","xué xí。wǒ měi tiān dú、tīng、xiě。"],
+["妈妈","你一个人在那里，也可以吗？","nǐ yí gè rén zài nà lǐ，yě kě yǐ ma？"],
+["莱奥","可以。我也可以自己做饭。","kě yǐ。wǒ yě kě yǐ zì jǐ zuò fàn。"],
+["妈妈","好。你的中文非常好。","hǎo。nǐ de zhōng wén fēi cháng hǎo。"],
+["莱奥","谢谢妈妈。我告诉你，今天我看了店铺，事情很多。","xiè xie mā ma。wǒ gào su nǐ，jīn tiān wǒ kàn le diàn pù，shì qing hěn duō。"],
+["妈妈","辛苦你。","xīn kǔ nǐ。"],
+["莱奥","明天爸爸来，小琳也来我的店。","míng tiān bà ba lái，Xiǎo Lín yě lái wǒ de diàn。"],
+["妈妈","好。你早点睡觉吧。","hǎo。nǐ zǎo diǎn shuì jiào ba。"],
+["莱奥","好。妈妈，再见。","hǎo。mā ma，zài jiàn。"],
+["妈妈","再见。","zài jiàn。"]
+]
+}
+];
+
+const lessonContainer = document.getElementById("generated-scenes");
+
+let showPinyin = true;
+let playbackSpeed = 1;
+let currentAudio = null;
+let nextSentenceNumber = 21;
+
+scenes.forEach((scene, sceneIndex) => {
+  const sceneDiv = document.createElement("div");
+  sceneDiv.className = "scene";
+  sceneDiv.id = "scene-" + (sceneIndex + 2);
+
+  const heading = document.createElement("h2");
+  heading.textContent = scene.title;
+  sceneDiv.appendChild(heading);
+
+  scene.lines.forEach((line) => {
+    const sentenceNumber = nextSentenceNumber++;
+
+    const sentenceDiv = document.createElement("div");
+    sentenceDiv.className = "sentence";
+
+    const speaker = document.createElement("div");
+    speaker.className = "speaker";
+    speaker.textContent = sentenceNumber + "：" + line[0];
+
+    const chinese = document.createElement("div");
+    chinese.className = "chinese";
+    chinese.textContent = line[1];
+
+    const pinyin = document.createElement("div");
+    pinyin.className = "pinyin";
+    pinyin.textContent = line[2];
+    pinyin.style.display = showPinyin ? "block" : "none";
+
+    const playButton = document.createElement("button");
+    playButton.className = "play-button";
+    playButton.textContent = "▶";
+    playButton.onclick = () => playAudio(sentenceNumber);
+
+    sentenceDiv.appendChild(speaker);
+    sentenceDiv.appendChild(chinese);
+    sentenceDiv.appendChild(pinyin);
+    sentenceDiv.appendChild(playButton);
+
+    sceneDiv.appendChild(sentenceDiv);
+  });
+
+  lessonContainer.appendChild(sceneDiv);
+});
+
+function togglePinyin() {
+  showPinyin = !showPinyin;
+
+  document.querySelectorAll(".pinyin").forEach(item => {
+    item.style.display = showPinyin ? "block" : "none";
+  });
+
+  document.getElementById("pinyin-toggle").textContent =
+    showPinyin ? "隐藏拼音" : "显示拼音";
+}
+
+function setSpeed(speed) {
+  playbackSpeed = speed;
+
+  if (currentAudio) {
+    currentAudio.playbackRate = playbackSpeed;
+  }
+}
+
+function playAudio(number) {
+  if (currentAudio) {
+    currentAudio.pause();
+  }
+
+  currentAudio = new Audio("audio/" + number + ".mp3");
+  currentAudio.playbackRate = playbackSpeed;
+
+  currentAudio.play().catch(error => {
+    console.error("音频播放失败：", error);
+  });
+}
+</script>
 
 </body>
 </html>
