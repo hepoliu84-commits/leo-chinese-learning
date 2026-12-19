@@ -3,157 +3,116 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Learn Chinese with Leo EP01. 免费学习中文：真实生活对话、逐句音频、拼音显示和五份学习资料。">
-<title>EP01 | Learn Chinese with Leo</title>
+<meta name="description" content="Learn Chinese with Leo in Shenyang. HSK 1 slow Chinese listening and conversation practice, with pinyin, sentence-by-sentence audio and free study materials.">
+<title>Leo in Shenyang · Episode 01 | OpenDoorChinese</title>
 <style>
+:root{--ink:#24313b;--muted:#71808b;--line:#e7ecef;--paper:#fff;--soft:#f5f8f8;--green:#247c69;--green-soft:#eaf5f1;--gold:#b77b35}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:24px}
-body{margin:0;background:#f6f7f8;color:#293640;font-family:Arial,"Microsoft YaHei",sans-serif;line-height:1.7}
-a{color:#28658d}
-.site-header{background:#263b50;color:#fff;padding:34px 18px;text-align:center}
-.site-header h1{font-size:28px;line-height:1.3;margin:0 0 8px;font-weight:650;letter-spacing:.2px}
-.site-header p{margin:0;color:#d9e3eb;font-size:15px}
-main{width:min(920px,calc(100% - 32px));margin:28px auto 48px}
-section{margin:0 0 22px}
-.panel{background:#fff;border:1px solid #e8ecef;border-radius:10px;padding:22px 24px}
-.eyebrow{font-size:12px;letter-spacing:1.3px;text-transform:uppercase;color:#8a969f;margin:0 0 5px}
-h2{color:#263b50;font-size:21px;line-height:1.4;margin:0 0 9px}
-.course-title{font-size:25px;margin:0 0 8px}
-.course-desc{margin:0;color:#596873}
-.course-meta{display:flex;gap:9px 20px;flex-wrap:wrap;margin-top:17px;color:#64727c;font-size:14px}
-.course-meta span{white-space:nowrap}
-.section-intro{margin:0 0 13px;color:#68757e;font-size:14px}
-.material-list{margin-top:10px}
-.material-item{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:11px 2px;border-bottom:1px solid #edf0f2}
-.material-item:last-child{border-bottom:0}
-.material-name{font-size:15px;color:#34434d}
-.material-name small{display:block;color:#87929a;font-size:12px;margin-top:1px}
-.material-item a{white-space:nowrap;text-decoration:none;font-size:14px;font-weight:600;color:#28658d}
-.material-item a:hover{text-decoration:underline}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f5f7f7;color:var(--ink);font-family:Arial,"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.65}
+a{color:inherit}
+.wrap{width:min(980px,calc(100% - 32px));margin:0 auto}
+header{padding:36px 0 25px;background:#fff;border-bottom:1px solid var(--line)}
+.brand{font-size:12px;letter-spacing:2px;color:var(--green);font-weight:700}
+h1{font-size:clamp(25px,4vw,36px);line-height:1.25;margin:10px 0 7px}
+.subtitle{color:var(--muted);font-size:15px}
+.meta{display:flex;gap:9px;flex-wrap:wrap;margin-top:17px}
+.pill{font-size:12px;color:#50616b;background:var(--soft);border:1px solid var(--line);border-radius:30px;padding:5px 11px}
+main{padding:24px 0 60px}
+.materials{background:#fff;border:1px solid #dce9e4;border-radius:14px;padding:18px 20px;margin-bottom:20px}
+.materials h2{font-size:17px;margin:0 0 4px}
+.materials p{font-size:13px;color:var(--muted);margin:0 0 13px}
+.material-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:9px}
+.material-link{display:block;text-decoration:none;text-align:center;padding:10px 12px;border:1px solid #d8e7e1;border-radius:9px;background:#fbfdfc;color:var(--green);font-size:13px;font-weight:600}
+.material-link:hover{background:var(--green-soft)}
+.video-section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 20px}
+.video-section h2{font-size:17px;margin:0 0 13px}
+.video-frame{width:100%;aspect-ratio:16/9;background:#17232b;border-radius:10px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.video-frame iframe{width:100%;height:100%;border:0}
+.video-placeholder{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#fff;text-align:center;padding:18px;background:linear-gradient(145deg,#263b43,#15252d)}
+.video-placeholder span{font-size:13px;color:#c5d1d5}
+.video-play{width:58px;height:58px;border-radius:50%;background:#fff;color:#247c69;display:grid;place-items:center;font-size:23px;padding-left:4px}
+.channel-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:13px}
+.channel-button{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border-radius:8px;padding:10px 16px;font-size:13px;font-weight:700}
+.watch-button{background:#f1f3f4;color:#34434b}
+.subscribe-button{background:#247c69;color:#fff}
+.channel-button[hidden]{display:none}
+.tools{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:12px;padding:11px 14px;margin:18px 0;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tools-label{font-size:13px;color:var(--muted);margin-right:auto}
+button{font:inherit;cursor:pointer}
+.control{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:8px;padding:7px 12px;font-size:13px}
+.control.active,.control.primary{background:var(--green);border-color:var(--green);color:#fff}
+.scene-nav{display:flex;gap:8px;overflow-x:auto;padding:3px 1px 13px;margin-bottom:12px}
+.scene-nav a{white-space:nowrap;text-decoration:none;font-size:12px;padding:7px 11px;border:1px solid var(--line);border-radius:30px;background:#fff;color:#586872}
+.scene-nav a:hover{border-color:var(--green);color:var(--green)}
+.scene{margin:0 0 22px;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;scroll-margin-top:90px}
+.scene-head{padding:17px 20px 14px;background:#fbfcfc;border-bottom:1px solid var(--line)}
+.scene-kicker{font-size:11px;letter-spacing:1.5px;color:var(--green);font-weight:700}
+.scene-title{font-size:19px;font-weight:700;margin:3px 0}
+.scene-en{font-size:13px;color:var(--muted)}
+.scene-desc{font-size:13px;color:#586872;margin:8px 0 0}
+.sentences{padding:3px 18px}
+.sentence{display:grid;grid-template-columns:42px 1fr auto;gap:12px;align-items:start;padding:15px 2px;border-bottom:1px solid #edf0f1}
+.sentence:last-child{border-bottom:0}
+.num{font-size:12px;color:#9aa5ab;padding-top:4px;font-variant-numeric:tabular-nums}
+.zh{font-size:18px;font-weight:600;line-height:1.5}
+.speaker{font-size:12px;color:var(--muted);font-weight:400;margin-right:6px}
+.pinyin{font-size:14px;color:#6b7d87;margin-top:4px}
+.pinyin.hidden{display:none}
+.english{font-size:13px;color:#64727b;margin-top:5px}
+.play{width:37px;height:37px;border:1px solid #d8e7e1;border-radius:50%;background:var(--green-soft);color:var(--green);font-size:16px;display:grid;place-items:center}
+.play:hover,.play.playing{background:var(--green);color:#fff}
+footer{text-align:center;padding:28px 12px 42px;color:var(--muted);font-size:12px}
+@media(max-width:600px){header{padding:27px 0 20px}.wrap{width:calc(100% - 22px)}.sentence{grid-template-columns:27px 1fr auto;gap:8px;padding:13px 0}.zh{font-size:17px}.sentences{padding:2px 12px}.scene-head{padding:15px}.tools{gap:7px}.control{padding:7px 9px}.tools-label{width:100%}}
 
-/* YouTube 视频区域 */
-.video-embed{position:relative;width:100%;aspect-ratio:16/9;background:#111;border-radius:8px;overflow:hidden}
-.video-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.video-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:15px}
-.video-actions a{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-size:14px;font-weight:700;border-radius:6px;padding:10px 16px}
-.video-primary{background:#c9362b;color:#fff}
-.video-primary:hover{background:#ad2c23}
-.video-subscribe{background:#263b50;color:#fff}
-.video-subscribe:hover{background:#3c5870}
-.video-study{color:#28658d;padding-left:2px!important;padding-right:2px!important}
-.video-caption{font-size:13px;color:#77848d;margin:10px 0 0}
-
-.learning-intro{margin-bottom:16px}
-.learning-intro p{margin:0;color:#68757e;font-size:14px}
-.learning-toolbar{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:16px 0 18px}
-.learning-toolbar button,.play-button{border:0;border-radius:6px;padding:9px 14px;background:#e8eef3;color:#263b50;cursor:pointer;font-size:14px}
-.learning-toolbar button:hover{background:#dce6ed}
-.learning-toolbar .active{background:#263b50;color:white}
-.scene-nav{display:flex;gap:7px;flex-wrap:wrap;padding:13px 0 18px;margin-bottom:18px;border-bottom:1px solid #e9edf0}
-.scene-nav a{font-size:13px;text-decoration:none;color:#526675;background:#f1f4f6;padding:5px 9px;border-radius:5px}
-.scene-nav a:hover{background:#e4ebf0}
-.scene{background:#fff;border:1px solid #e8ecef;border-radius:9px;padding:20px 22px;margin:0 0 15px;scroll-margin-top:18px}
-.scene h2{font-size:18px;margin:0 0 7px;padding-bottom:11px;border-bottom:1px solid #e9edf0}
-.sentence{position:relative;padding:13px 0 14px;border-bottom:1px solid #edf0f2}
-.sentence:last-child{border-bottom:0;padding-bottom:2px}
-.speaker{font-size:13px;color:#82909a;margin-bottom:2px}
-.chinese{font-size:19px;line-height:1.6;color:#293640;margin-bottom:2px}
-.pinyin{font-size:14px;color:#7a8790;line-height:1.55}
-.play-button{background:#263b50;color:#fff;padding:5px 11px;margin-top:7px;font-size:13px}
-.play-button:hover{background:#3c5870}
-footer{text-align:center;padding:26px 16px 34px;color:#89949b;font-size:13px}
-@media(max-width:600px){
-.site-header{padding:27px 15px}
-.site-header h1{font-size:23px}
-main{width:calc(100% - 22px);margin:18px auto 34px}
-.panel{padding:18px 16px}
-.course-title{font-size:21px}
-.material-item{align-items:flex-start}
-.material-name{font-size:14px}
-.scene{padding:17px 15px}
-.chinese{font-size:18px}
-.learning-toolbar{gap:7px}
-.learning-toolbar button{padding:8px 10px;font-size:13px}
-.video-actions a{font-size:13px;padding:9px 12px}
-}
+.learning-intro{margin:20px 0 14px}
+.learning-intro .eyebrow{font-size:11px;letter-spacing:1.5px;color:var(--green);font-weight:700;margin:0}
+.learning-intro h2{font-size:22px;margin:4px 0}
+.learning-intro p:last-child{font-size:13px;color:var(--muted);margin:0}
+.scene{padding:0 18px 8px}
+.scene h2{font-size:18px;margin:0 -18px 4px;padding:16px 18px;background:#fbfcfc;border-bottom:1px solid var(--line)}
+.sentence{display:block;padding:13px 2px;border-bottom:1px solid #edf0f1}
+.speaker{font-size:12px;color:var(--muted);margin:0 0 2px}
+.chinese{font-size:18px;font-weight:600;line-height:1.5;color:var(--ink);margin:0}
+.pinyin{font-size:14px;color:#6b7d87;margin-top:4px;line-height:1.5}
+.play-button{border:1px solid #d8e7e1;border-radius:20px;background:var(--green-soft);color:var(--green);padding:5px 13px;margin-top:7px;font-size:13px}
+.play-button:hover{background:var(--green);color:#fff}
+.scene-nav{flex-wrap:nowrap}
+@media(max-width:600px){.scene{padding:0 12px 6px}.scene h2{margin:0 -12px;padding:14px 12px}.chinese{font-size:17px}}
 </style>
 </head>
 <body>
 
-<header class="site-header">
-<h1>Learn Chinese with Leo</h1>
-<p>免费中文学习资源 · Free Chinese Learning Resources</p>
+<header>
+<div class="wrap">
+<div class="brand">OPENDOORCHINESE</div>
+<h1>莱奥在沈阳 · 第一集</h1>
+<div class="subtitle">Leo in Shenyang · Episode 01 — A Day Before Opening the Coffee Shop</div>
+<div class="meta"><span class="pill">HSK 1</span><span class="pill">13 Scenes</span><span class="pill">285 Sentences</span><span class="pill">Slow Chinese Listening &amp; Conversation</span></div>
+</div>
 </header>
 
-<main>
+<main class="wrap">
 
-<section class="panel">
-<p class="eyebrow">Episode 01</p>
-<h2 class="course-title">开店前的一天</h2>
-<p class="course-desc">A Day Before Opening the Coffee Shop</p>
-<p class="course-desc" style="margin-top:10px">跟着莱奥在沈阳的一天，学习真实生活中的中文表达。你可以听每一句对话、查看拼音，也可以下载配套学习资料，按照自己的节奏练习。</p>
-<div class="course-meta">
-<span>13 个生活场景</span>
-<span>285 句对话</span>
-<span>逐句音频</span>
-<span>5 份免费资料</span>
+<section class="materials" id="study-materials">
+<h2>Free Study Materials · 免费学习资料</h2>
+<p>Download the study materials for this episode. All resources are free.</p>
+<div class="material-links">
+<a class="material-link" href="materials/ep01/01_%E5%89%A7%E6%9C%AC%E6%96%87%E7%A8%BF.pdf" download>01 · 剧本文稿 PDF</a>
+<a class="material-link" href="materials/ep01/02_%E9%87%8D%E7%82%B9%E7%94%9F%E8%AF%8D%E8%A1%A8.pdf" download>02 · 重点生词表 PDF</a>
+<a class="material-link" href="materials/ep01/03_%E6%9C%AC%E9%9B%86%E8%AF%AD%E6%B3%95%E8%A6%81%E7%82%B9.pdf" download>03 · 本集语法要点 PDF</a>
+<a class="material-link" href="materials/ep01/04_%E9%98%85%E8%AF%BB%E7%90%86%E8%A7%A3_%E5%B0%8F%E6%95%85%E4%BA%8B.pdf" download>04 · 阅读理解 PDF</a>
+<a class="material-link" href="materials/ep01/05_%E8%AF%BE%E5%90%8E%E7%BB%83%E4%B9%A0%2B%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf" download>05 · 课后练习与答案 PDF</a>
 </div>
 </section>
 
-<section class="panel" id="materials">
-<h2>免费学习资料</h2>
-<p class="section-intro">五份配套资料，免费下载。无需注册或登录。</p>
-<div class="material-list">
-
-<div class="material-item">
-<div class="material-name">01 · 剧本文稿<small>Complete Script</small></div>
-<a href="materials/01_%E5%89%A7%E6%9C%AC%E6%96%87%E7%A8%BF.pdf" download>下载 PDF ↓</a>
+<section class="video-section" id="episode-video">
+<h2>Watch the Episode · 观看本集视频</h2>
+<div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/prKp7qxsVws" title="Leo Gets Ready to Open a Café in China | HSK 1 Chinese Listening &amp; Conversation Practice | Leo in China #1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="channel-actions">
+<a class="channel-button watch-button" href="https://youtu.be/prKp7qxsVws" target="_blank" rel="noopener">▶ &nbsp; Watch on YouTube</a>
+<a class="channel-button subscribe-button" href="https://www.youtube.com/@opendoorchinese?sub_confirmation=1" target="_blank" rel="noopener">＋ &nbsp; Subscribe</a>
 </div>
-
-<div class="material-item">
-<div class="material-name">02 · 重点生词表<small>Vocabulary List</small></div>
-<a href="materials/02_%E9%87%8D%E7%82%B9%E7%94%9F%E8%AF%8D%E8%A1%A8.pdf" download>下载 PDF ↓</a>
-</div>
-
-<div class="material-item">
-<div class="material-name">03 · 本集语法要点<small>Grammar Notes</small></div>
-<a href="materials/03_%E6%9C%AC%E9%9B%86%E8%AF%AD%E6%B3%95%E8%A6%81%E7%82%B9.pdf" download>下载 PDF ↓</a>
-</div>
-
-<div class="material-item">
-<div class="material-name">04 · 阅读理解：小故事<small>Reading Comprehension</small></div>
-<a href="materials/04_%E9%98%85%E8%AF%BB%E7%90%86%E8%A7%A3_%E5%B0%8F%E6%95%85%E4%BA%8B.pdf" download>下载 PDF ↓</a>
-</div>
-
-<div class="material-item">
-<div class="material-name">05 · 课后练习与参考答案<small>Exercises &amp; Answers</small></div>
-<a href="materials/05_%E8%AF%BE%E5%90%8E%E7%BB%83%E4%B9%A0%2B%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf" download>下载 PDF ↓</a>
-</div>
-
-</div>
-</section>
-
-<section class="panel" id="video">
-<h2>本集视频</h2>
-
-<div class="video-embed">
-<iframe
-src="https://www.youtube-nocookie.com/embed/prKp7qxsVws"
-title="Leo Gets Ready to Open a Café in China | HSK 1 Chinese Listening &amp; Conversation Practice | Leo in China #1"
-loading="lazy"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-referrerpolicy="strict-origin-when-cross-origin"
-allowfullscreen>
-</iframe>
-</div>
-
-<div class="video-actions">
-<a class="video-primary" href="https://youtu.be/prKp7qxsVws" target="_blank" rel="noopener noreferrer">▶ 在 YouTube 观看本集</a>
-<a class="video-subscribe" href="https://www.youtube.com/@opendoorchinese?sub_confirmation=1" target="_blank" rel="noopener noreferrer">订阅 YouTube 频道</a>
-<a class="video-study" href="#learning">从第一句开始学习 ↓</a>
-</div>
-
-<p class="video-caption">建议在 YouTube 观看、点赞并订阅，支持我们持续制作免费的中文学习内容。</p>
 </section>
 
 <section id="learning">
@@ -163,13 +122,13 @@ allowfullscreen>
 <p>点击每句话下方的播放按钮，听中文原声。可以随时显示或隐藏拼音，也可以调整播放速度。</p>
 </div>
 
-<div class="panel" style="padding-top:15px;padding-bottom:13px">
-<div class="learning-toolbar">
-<button id="pinyin-toggle" class="active" onclick="togglePinyin()">隐藏拼音</button>
-<button onclick="setSpeed(0.75)">0.75× 慢速</button>
-<button class="active" onclick="setSpeed(1)">1× 正常速度</button>
+<div class="tools" aria-label="学习控制">
+<span class="tools-label">Sentence-by-sentence practice · 逐句学习</span>
+<button id="pinyin-toggle" class="control active" type="button" onclick="togglePinyin()">隐藏拼音</button>
+<button class="control" type="button" onclick="setSpeed(0.75)">0.75× 慢速</button>
+<button class="control active" type="button" onclick="setSpeed(1)">1× 正常</button>
+<button class="control" type="button" onclick="stopAudio()">停止播放</button>
 </div>
-
 <nav class="scene-nav" aria-label="场景导航">
 <a href="#scene-1">场景 1</a>
 <a href="#scene-2">场景 2</a>
@@ -185,7 +144,6 @@ allowfullscreen>
 <a href="#scene-12">场景 12</a>
 <a href="#scene-13">场景 13</a>
 </nav>
-</div>
 
 <div id="lesson-content">
 
@@ -319,7 +277,7 @@ allowfullscreen>
 </section>
 </main>
 
-<footer>Learn Chinese with Leo · 免费学习，随时开始。</footer>
+<footer>OpenDoorChinese · Learn Chinese through everyday stories and conversations.</footer>
 
 <script>const scenes = [
 {
@@ -720,16 +678,18 @@ function setSpeed(speed) {
 }
 
 function playAudio(number) {
+  if (currentAudio) currentAudio.pause();
+  currentAudio = new Audio("audio/ep01/" + number + ".mp3");
+  currentAudio.playbackRate = playbackSpeed;
+  currentAudio.play().catch(error => console.error("音频播放失败：", error));
+}
+
+function stopAudio() {
   if (currentAudio) {
     currentAudio.pause();
+    currentAudio.currentTime = 0;
+    currentAudio = null;
   }
-
-  currentAudio = new Audio("audio/" + number + ".mp3");
-  currentAudio.playbackRate = playbackSpeed;
-
-  currentAudio.play().catch(error => {
-    console.error("音频播放失败：", error);
-  });
 }
 </script>
 
