@@ -136,15 +136,14 @@ if (YOUTUBE_SUBSCRIBE_URL.trim()) {
   subscribeLink.hidden = false;
 }
 
-/* 请把下面5个文件名替换成你上传到 materials/ep02/ 的真实PDF文件名 */
+/* 第二集学习资料 */
 const MATERIALS = [
-  {label:"学习资料 1 · PDF", file:"REPLACE_WITH_PDF_1.pdf"},
-  {label:"学习资料 2 · PDF", file:"REPLACE_WITH_PDF_2.pdf"},
-  {label:"学习资料 3 · PDF", file:"REPLACE_WITH_PDF_3.pdf"},
-  {label:"学习资料 4 · PDF", file:"REPLACE_WITH_PDF_4.pdf"},
-  {label:"学习资料 5 · PDF", file:"REPLACE_WITH_PDF_5.pdf"}
+  {label:"学习资料 1 · PDF", file:"01_剧本文稿.pdf"},
+  {label:"学习资料 2 · PDF", file:"02_重点生词表.pdf"},
+  {label:"学习资料 3 · PDF", file:"03_本集语法要点.pdf"},
+  {label:"学习资料 4 · PDF", file:"04_阅读理解_小故事.pdf"},
+  {label:"学习资料 5 · PDF", file:"05_课后练习+参考答案.pdf"}
 ];
-
 const materialLinks = document.getElementById("materialLinks");
 MATERIALS.forEach(item => {
   const a = document.createElement("a");
