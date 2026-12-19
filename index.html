@@ -679,7 +679,7 @@ function setSpeed(speed) {
 
 function playAudio(number) {
   if (currentAudio) currentAudio.pause();
-  currentAudio = new Audio("audio/ep01/" + number + ".mp3");
+  currentAudio = new Audio("audio/audio/" + number + ".mp3");
   currentAudio.playbackRate = playbackSpeed;
   currentAudio.play().catch(error => console.error("音频播放失败：", error));
 }
