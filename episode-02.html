@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Learn Chinese with Leo in Shenyang. HSK 1 slow Chinese listening and conversation practice, with pinyin, English translations, sentence-by-sentence audio and free study materials.">
+<title>Leo in Shenyang · Episode 02 | OpenDoorChinese</title>
+<style>
+:root{--ink:#24313b;--muted:#71808b;--line:#e7ecef;--paper:#fff;--soft:#f5f8f8;--green:#247c69;--green-soft:#eaf5f1;--gold:#b77b35}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f5f7f7;color:var(--ink);font-family:Arial,"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.65}
+a{color:inherit}
+.wrap{width:min(980px,calc(100% - 32px));margin:0 auto}
+header{padding:36px 0 25px;background:#fff;border-bottom:1px solid var(--line)}
+.brand{font-size:12px;letter-spacing:2px;color:var(--green);font-weight:700}
+h1{font-size:clamp(25px,4vw,36px);line-height:1.25;margin:10px 0 7px}
+.subtitle{color:var(--muted);font-size:15px}
+.meta{display:flex;gap:9px;flex-wrap:wrap;margin-top:17px}
+.pill{font-size:12px;color:#50616b;background:var(--soft);border:1px solid var(--line);border-radius:30px;padding:5px 11px}
+main{padding:24px 0 60px}
+.materials{background:#fff;border:1px solid #dce9e4;border-radius:14px;padding:18px 20px;margin-bottom:20px}
+.materials h2{font-size:17px;margin:0 0 4px}
+.materials p{font-size:13px;color:var(--muted);margin:0 0 13px}
+.material-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:9px}
+.material-link{display:block;text-decoration:none;text-align:center;padding:10px 12px;border:1px solid #d8e7e1;border-radius:9px;background:#fbfdfc;color:var(--green);font-size:13px;font-weight:600}
+.material-link:hover{background:var(--green-soft)}
+.video-section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 20px}
+.video-section h2{font-size:17px;margin:0 0 13px}
+.video-frame{width:100%;aspect-ratio:16/9;background:#17232b;border-radius:10px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.video-frame iframe{width:100%;height:100%;border:0}
+.video-placeholder{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#fff;text-align:center;padding:18px;background:linear-gradient(145deg,#263b43,#15252d)}
+.video-placeholder span{font-size:13px;color:#c5d1d5}
+.video-play{width:58px;height:58px;border-radius:50%;background:#fff;color:#247c69;display:grid;place-items:center;font-size:23px;padding-left:4px}
+.channel-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:13px}
+.channel-button{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border-radius:8px;padding:10px 16px;font-size:13px;font-weight:700}
+.watch-button{background:#f1f3f4;color:#34434b}
+.subscribe-button{background:#247c69;color:#fff}
+.channel-button[hidden]{display:none}
+.tools{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:12px;padding:11px 14px;margin:18px 0;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tools-label{font-size:13px;color:var(--muted);margin-right:auto}
+button{font:inherit;cursor:pointer}
+.control{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:8px;padding:7px 12px;font-size:13px}
+.control.active,.control.primary{background:var(--green);border-color:var(--green);color:#fff}
+.scene-nav{display:flex;gap:8px;overflow-x:auto;padding:3px 1px 13px;margin-bottom:12px}
+.scene-nav a{white-space:nowrap;text-decoration:none;font-size:12px;padding:7px 11px;border:1px solid var(--line);border-radius:30px;background:#fff;color:#586872}
+.scene-nav a:hover{border-color:var(--green);color:var(--green)}
+.scene{margin:0 0 22px;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;scroll-margin-top:90px}
+.scene-head{padding:17px 20px 14px;background:#fbfcfc;border-bottom:1px solid var(--line)}
+.scene-kicker{font-size:11px;letter-spacing:1.5px;color:var(--green);font-weight:700}
+.scene-title{font-size:19px;font-weight:700;margin:3px 0}
+.scene-en{font-size:13px;color:var(--muted)}
+.scene-desc{font-size:13px;color:#586872;margin:8px 0 0}
+.sentences{padding:3px 18px}
+.sentence{display:grid;grid-template-columns:42px 1fr auto;gap:12px;align-items:start;padding:15px 2px;border-bottom:1px solid #edf0f1}
+.sentence:last-child{border-bottom:0}
+.num{font-size:12px;color:#9aa5ab;padding-top:4px;font-variant-numeric:tabular-nums}
+.zh{font-size:18px;font-weight:600;line-height:1.5}
+.speaker{font-size:12px;color:var(--muted);font-weight:400;margin-right:6px}
+.pinyin{font-size:14px;color:#6b7d87;margin-top:4px}
+.pinyin.hidden{display:none}
+.english{font-size:13px;color:#64727b;margin-top:5px}
+.play{width:37px;height:37px;border:1px solid #d8e7e1;border-radius:50%;background:var(--green-soft);color:var(--green);font-size:16px;display:grid;place-items:center}
+.play:hover,.play.playing{background:var(--green);color:#fff}
+footer{text-align:center;padding:28px 12px 42px;color:var(--muted);font-size:12px}
+@media(max-width:600px){header{padding:27px 0 20px}.wrap{width:calc(100% - 22px)}.sentence{grid-template-columns:27px 1fr auto;gap:8px;padding:13px 0}.zh{font-size:17px}.sentences{padding:2px 12px}.scene-head{padding:15px}.tools{gap:7px}.control{padding:7px 9px}.tools-label{width:100%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">OPENDOORCHINESE</div>
+    <h1>莱奥在沈阳 · 第二集</h1>
+    <div class="subtitle">Leo in Shenyang · Episode 02 — Meeting New Friends &amp; Getting Ready to Open</div>
+    <div class="meta">
+      <span class="pill">HSK 1</span><span class="pill">8 Scenes</span><span class="pill">151 Sentences</span><span class="pill">Slow Chinese Listening &amp; Conversation</span>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="materials" id="study-materials">
+    <h2>Free Study Materials · 免费学习资料</h2>
+    <p>Download the study materials for this episode. All resources are free.</p>
+    <div class="material-links" id="materialLinks"></div>
+  </section>
+
+  <section class="video-section" id="episode-video">
+    <h2>Watch the Episode · 观看本集视频</h2>
+    <div class="video-frame" id="videoFrame">
+      <div class="video-placeholder">
+        <div class="video-play">▶</div>
+        <strong>Leo in Shenyang · Episode 02</strong>
+        <span>第二集发布后，将在这里直接播放。</span>
+      </div>
+    </div>
+    <div class="channel-actions" id="channelActions">
+      <a class="channel-button watch-button" id="watchOnYoutube" href="#" target="_blank" rel="noopener" hidden>▶ &nbsp; Watch on YouTube</a>
+      <a class="channel-button subscribe-button" id="subscribeChannel" href="#" target="_blank" rel="noopener" hidden>＋ &nbsp; Subscribe</a>
+    </div>
+  </section>
+
+  <div class="tools" aria-label="学习控制">
+    <span class="tools-label">Sentence-by-sentence practice · 逐句学习</span>
+    <button class="control active" id="pinyinToggle" type="button">隐藏拼音</button>
+    <button class="control" id="slowBtn" type="button">0.75× 慢速</button>
+    <button class="control active" id="normalBtn" type="button">1× 正常</button>
+    <button class="control" id="stopBtn" type="button">停止播放</button>
+  </div>
+
+  <nav class="scene-nav" id="sceneNav" aria-label="场景导航"></nav>
+  <div id="lesson"></div>
+</main>
+<footer>OpenDoorChinese · Learn Chinese through everyday stories and conversations.</footer>
+
+<script>
+const DATA = {"scenes": [{"title": "机场・早上｜接爸爸", "en_title": "Airport · Morning | Picking up Dad", "description": "机场出口，爸爸走出来，看见莱奥", "en_description": "At the airport exit, Dad walks out and sees Leo.", "startSentence": 1, "shortTitle": "接爸爸", "endSentence": 19}, {"title": "快递柜前・上午｜取快递（一）", "en_title": "Parcel locker · Morning | Getting parcels (1)", "description": "莱奥拿着手机，来到快递柜前。路人正在取快递。", "en_description": "Leo holds his phone and comes to the parcel locker. A passer-by is picking up a parcel.", "startSentence": 20, "shortTitle": "取快递（一）", "endSentence": 41}, {"title": "咖啡店内・上午｜快递员上门", "en_title": "Inside the coffee shop · Morning | Courier delivers", "description": "莱奥拿着快递回到咖啡店里。快递小哥也送来了几个箱子。", "en_description": "Leo carries his parcel back into the coffee shop. The courier also brings several boxes.", "startSentence": 42, "shortTitle": "快递员上门", "endSentence": 59}, {"title": "咖啡店・上午｜李波过来帮忙", "en_title": "Coffee shop · Morning | Li Bo comes to help", "description": "李波从隔壁店里过来，看到莱奥正在整理东西。", "en_description": "Li Bo comes over from next door and sees Leo tidying up.", "startSentence": 60, "shortTitle": "李波过来帮忙", "endSentence": 72}, {"title": "咖啡店・上午十点｜认识小琳", "en_title": "Coffee shop · 10 a.m. | Meeting Xiaolin", "description": "上午十点，大伟带着小琳来到咖啡店。", "en_description": "At ten in the morning, Dawei brings Xiaolin to the coffee shop.", "startSentence": 73, "shortTitle": "认识小琳", "endSentence": 88}, {"title": "咖啡店・上午｜没有收款码", "en_title": "Coffee shop · Morning | No payment code", "description": "大家一起整理店面，李波看到收银台。", "en_description": "Everyone tidies the shop together. Li Bo looks at the counter.", "startSentence": 89, "shortTitle": "没有收款码", "endSentence": 103}, {"title": "咖啡店・上午｜杨阿姨来上班", "en_title": "Coffee shop · Morning | Aunt Yang comes to work", "description": "房东阿姨带着杨阿姨来到咖啡店。", "en_description": "The landlady brings Aunt Yang to the coffee shop.", "startSentence": 104, "shortTitle": "杨阿姨来上班", "endSentence": 123}, {"title": "咖啡店・上午｜开业前的习俗", "en_title": "Coffee shop · Morning | Customs before opening", "description": "店里只剩下莱奥和小琳，两个人继续整理。", "en_description": "Only Leo and Xiaolin are left in the shop, still tidying up.", "startSentence": 124, "shortTitle": "开业前的习俗", "endSentence": 151}], "sentences": [{"number": 1, "speaker": "爸爸", "zh": "莱奥！", "py": "lái ào", "en": "Leo!"}, {"number": 2, "speaker": "莱奥", "zh": "爸爸！", "py": "bà ba", "en": "Dad!"}, {"number": 3, "speaker": "爸爸", "zh": "谢谢你来接我。", "py": "xiè xie nǐ lái jiē wǒ", "en": "Thank you for coming to pick me up."}, {"number": 4, "speaker": "莱奥", "zh": "不用客气！好久不见！", "py": "bú yòng kè qi ！ hǎo jiǔ bú jiàn ！", "en": "You're welcome! Long time no see!"}, {"number": 5, "speaker": "爸爸", "zh": "好久不见！我很想你。", "py": "hǎo jiǔ bú jiàn ！ wǒ hěn xiǎng nǐ", "en": "Long time no see! I missed you a lot."}, {"number": 6, "speaker": "莱奥", "zh": "我也很想你。你累吗？", "py": "wǒ yě hěn xiǎng nǐ 。 nǐ lèi ma", "en": "I missed you too. Are you tired?"}, {"number": 7, "speaker": "爸爸", "zh": "有一点儿累。", "py": "yǒu yì diǎn er lèi", "en": "A little tired."}, {"number": 8, "speaker": "莱奥", "zh": "你的箱子呢？", "py": "nǐ de xiāng zi ne", "en": "Where is your suitcase?"}, {"number": 9, "speaker": "爸爸", "zh": "在这里。", "py": "zài zhè lǐ", "en": "Here it is."}, {"number": 10, "speaker": "莱奥", "zh": "重不重？", "py": "zhòng bù zhòng", "en": "Is it heavy?"}, {"number": 11, "speaker": "爸爸", "zh": "不重。", "py": "bù zhòng", "en": "Not heavy."}, {"number": 12, "speaker": "莱奥", "zh": "我们回家吧。", "py": "wǒ men huí jiā ba", "en": "Let's go home."}, {"number": 13, "speaker": "爸爸", "zh": "好，我想回家休息。", "py": "hǎo ， wǒ xiǎng huí jiā xiū xi", "en": "OK, I want to go home and rest."}, {"number": 14, "speaker": "莱奥", "zh": "好，我送你回家。", "py": "hǎo ， wǒ sòng nǐ huí jiā", "en": "OK, I'll take you home."}, {"number": 15, "speaker": "爸爸", "zh": "你的店里忙吗？", "py": "nǐ de diàn lǐ máng ma", "en": "Is your shop busy?"}, {"number": 16, "speaker": "莱奥", "zh": "很忙。今天有很多东西要送来。", "py": "hěn máng 。 jīn tiān yǒu hěn duō dōng xi yào sòng lái", "en": "Very busy. A lot of things are being delivered today."}, {"number": 17, "speaker": "爸爸", "zh": "那你送我回家以后，就回店里吧。", "py": "nà nǐ sòng wǒ huí jiā yǐ hòu ， jiù huí diàn lǐ ba", "en": "Then after you take me home, go back to the shop."}, {"number": 18, "speaker": "莱奥", "zh": "好，我再回去。", "py": "hǎo ， wǒ zài huí qù", "en": "OK, I'll go back."}, {"number": 19, "speaker": "爸爸", "zh": "好，我们走吧！", "py": "hǎo ， wǒ men zǒu ba", "en": "OK, let's go!"}, {"number": 20, "speaker": "莱奥", "zh": "你好，打扰一下。", "py": "nǐ hǎo ， dǎ rǎo yí xià", "en": "Hello, excuse me."}, {"number": 21, "speaker": "路人", "zh": "你好。", "py": "nǐ hǎo", "en": "Hello."}, {"number": 22, "speaker": "莱奥", "zh": "我要取快递，可是我不会。", "py": "wǒ yào qǔ kuài dì ， kě shì wǒ bú huì", "en": "I want to pick up a parcel, but I don't know how."}, {"number": 23, "speaker": "路人", "zh": "你有手机吗？", "py": "nǐ yǒu shǒu jī ma", "en": "Do you have a phone?"}, {"number": 24, "speaker": "莱奥", "zh": "有，在这里。", "py": "yǒu ， zài zhè lǐ", "en": "Yes, here it is."}, {"number": 25, "speaker": "路人", "zh": "你看，手机上有号码。", "py": "nǐ kàn ， shǒu jī shàng yǒu hào mǎ", "en": "Look, there is a number on your phone."}, {"number": 26, "speaker": "莱奥", "zh": "这个号码有什么用？", "py": "zhè ge hào mǎ yǒu shén me yòng", "en": "What is this number for?"}, {"number": 27, "speaker": "路人", "zh": "这是取件码。输入这个号码，柜子就开了。", "py": "zhè shì qǔ jiàn mǎ 。 shū rù zhè ge hào mǎ ， guì zi jiù kāi le", "en": "This is the pickup code. Enter the number, and the locker opens."}, {"number": 28, "speaker": "莱奥", "zh": "哦，原来是这样。", "py": "ò ， yuán lái shì zhè yàng", "en": "Oh, so that's how it works."}, {"number": 29, "speaker": "路人", "zh": "你试一下。", "py": "nǐ shì yí xià", "en": "Try it."}, {"number": 30, "speaker": "莱奥", "zh": "好了！柜子开了。", "py": "hǎo le ！ guì zi kāi le", "en": "Done! The locker is open."}, {"number": 31, "speaker": "路人", "zh": "你的快递在里面。", "py": "nǐ de kuài dì zài lǐ miàn", "en": "Your parcel is inside."}, {"number": 32, "speaker": "莱奥", "zh": "谢谢你！", "py": "xiè xie nǐ", "en": "Thank you!"}, {"number": 33, "speaker": "路人", "zh": "不用客气。", "py": "bú yòng kè qi", "en": "You're welcome."}, {"number": 34, "speaker": "莱奥", "zh": "我还有问题。", "py": "wǒ hái yǒu wèn tí", "en": "I have another question."}, {"number": 35, "speaker": "路人", "zh": "你说。", "py": "nǐ shuō", "en": "Go ahead."}, {"number": 36, "speaker": "莱奥", "zh": "快递都在这里吗？", "py": "kuài dì dōu zài zhè lǐ ma", "en": "Are all the parcels here?"}, {"number": 37, "speaker": "路人", "zh": "不是。有的在快递点。", "py": "bú shì 。 yǒu de zài kuài dì diǎn", "en": "No. Some are at the pickup point."}, {"number": 38, "speaker": "莱奥", "zh": "快递点在哪里？", "py": "kuài dì diǎn zài nǎ lǐ", "en": "Where is the pickup point?"}, {"number": 39, "speaker": "路人", "zh": "在前面，你可以去那里取快递。", "py": "zài qián miàn ， nǐ kě yǐ qù nà lǐ qǔ kuài dì", "en": "It's ahead. You can go there to pick it up."}, {"number": 40, "speaker": "莱奥", "zh": "我明白了。谢谢你！", "py": "wǒ míng bai le 。 xiè xie nǐ", "en": "I see. Thank you!"}, {"number": 41, "speaker": "路人", "zh": "不客气！", "py": "bú kè qi", "en": "You're welcome!"}, {"number": 42, "speaker": "快递小哥", "zh": "你好，你是莱奥吗？", "py": "nǐ hǎo ， nǐ shì lái ào ma", "en": "Hello, are you Leo?"}, {"number": 43, "speaker": "莱奥", "zh": "对，我是莱奥。", "py": "duì ， wǒ shì lái ào", "en": "Yes, I'm Leo."}, {"number": 44, "speaker": "快递小哥", "zh": "你好，这是你的快递。", "py": "nǐ hǎo ， zhè shì nǐ de kuài dì", "en": "Hello, this is your parcel."}, {"number": 45, "speaker": "莱奥", "zh": "这么多箱子！", "py": "zhè me duō xiāng zi", "en": "So many boxes!"}, {"number": 46, "speaker": "快递小哥", "zh": "对，五个。你看一看。", "py": "duì ， wǔ gè 。 nǐ kàn yi kàn", "en": "Yes, five of them. Have a look."}, {"number": 47, "speaker": "莱奥", "zh": "好，我看看。", "py": "hǎo ， wǒ kàn kan", "en": "OK, let me have a look."}, {"number": 48, "speaker": "快递小哥", "zh": "都在这里，没问题吧？", "py": "dōu zài zhè lǐ ， méi wèn tí ba", "en": "They're all here. No problem, right?"}, {"number": 49, "speaker": "莱奥", "zh": "没问题。谢谢你送过来！", "py": "méi wèn tí 。 xiè xie nǐ sòng guò lái", "en": "No problem. Thank you for bringing them over!"}, {"number": 50, "speaker": "快递小哥", "zh": "不客气。你不在店里怎么办？", "py": "bú kè qi 。 nǐ bú zài diàn lǐ zěn me bàn", "en": "You're welcome. What if you're not in the shop?"}, {"number": 51, "speaker": "莱奥", "zh": "我不在？怎么办？", "py": "wǒ bú zài ？ zěn me bàn", "en": "I'm not here? Then what?"}, {"number": 52, "speaker": "快递小哥", "zh": "可以请门卫帮你收。", "py": "kě yǐ qǐng mén wèi bāng nǐ shōu", "en": "You can ask the gatekeeper to collect them for you."}, {"number": 53, "speaker": "莱奥", "zh": "门卫可以收吗？", "py": "mén wèi kě yǐ shōu ma", "en": "The gatekeeper can collect them?"}, {"number": 54, "speaker": "快递小哥", "zh": "可以。你不在的时候，让他帮你收。", "py": "kě yǐ 。 nǐ bú zài de shí hou ， ràng tā bāng nǐ shōu", "en": "Yes. When you're not here, let him collect them for you."}, {"number": 55, "speaker": "莱奥", "zh": "太好了！我不在，就请他帮我收。", "py": "tài hǎo le ！ wǒ bú zài ， jiù qǐng tā bāng wǒ shōu", "en": "Great! When I'm out, I'll ask him to collect them."}, {"number": 56, "speaker": "快递小哥", "zh": "对，很方便。", "py": "duì ， hěn fāng biàn", "en": "Right, very convenient."}, {"number": 57, "speaker": "莱奥", "zh": "谢谢你！", "py": "xiè xie nǐ", "en": "Thank you!"}, {"number": 58, "speaker": "快递小哥", "zh": "不客气，再见！", "py": "bú kè qi ， zài jiàn", "en": "You're welcome. Goodbye!"}, {"number": 59, "speaker": "莱奥", "zh": "再见！", "py": "zài jiàn", "en": "Goodbye!"}, {"number": 60, "speaker": "李波", "zh": "莱奥，你在忙什么呢？", "py": "lái ào ， nǐ zài máng shén me ne", "en": "Leo, what are you busy with?"}, {"number": 61, "speaker": "莱奥", "zh": "我在收拾东西。", "py": "wǒ zài shōu shi dōng xi", "en": "I'm tidying things up."}, {"number": 62, "speaker": "李波", "zh": "东西这么多啊！", "py": "dōng xi zhè me duō a", "en": "So many things!"}, {"number": 63, "speaker": "莱奥", "zh": "是啊，还没收拾完。", "py": "shì a ， hái méi shōu shi wán", "en": "Yes, I haven't finished yet."}, {"number": 64, "speaker": "李波", "zh": "我来帮你吧！", "py": "wǒ lái bāng nǐ ba", "en": "Let me help you!"}, {"number": 65, "speaker": "莱奥", "zh": "好啊，谢谢你！", "py": "hǎo a ， xiè xie nǐ", "en": "Sure, thank you!"}, {"number": 66, "speaker": "李波", "zh": "这些箱子放在哪里？", "py": "zhè xiē xiāng zi fàng zài nǎ lǐ", "en": "Where should these boxes go?"}, {"number": 67, "speaker": "莱奥", "zh": "放在里面吧。", "py": "fàng zài lǐ miàn ba", "en": "Put them inside."}, {"number": 68, "speaker": "李波", "zh": "好，我来搬。", "py": "hǎo ， wǒ lái bān", "en": "OK, I'll move them."}, {"number": 69, "speaker": "莱奥", "zh": "那个也放进去吧。", "py": "nà ge yě fàng jìn qù ba", "en": "Put that one in too."}, {"number": 70, "speaker": "李波", "zh": "好，没问题。", "py": "hǎo ， méi wèn tí", "en": "OK, no problem."}, {"number": 71, "speaker": "莱奥", "zh": "今天真是谢谢你了！", "py": "jīn tiān zhēn shì xiè xie nǐ le", "en": "Thank you so much for today!"}, {"number": 72, "speaker": "李波", "zh": "没事，大家都是邻居嘛！", "py": "méi shì ， dà jiā dōu shì lín jū ma", "en": "It's nothing, we're all neighbours!"}, {"number": 73, "speaker": "大伟", "zh": "莱奥，我们来了！", "py": "lái ào ， wǒ men lái le", "en": "Leo, we're here!"}, {"number": 74, "speaker": "莱奥", "zh": "大伟，你们来了！", "py": "dà wěi ， nǐ men lái le", "en": "Dawei, you're here!"}, {"number": 75, "speaker": "大伟", "zh": "这是小琳。", "py": "zhè shì xiǎo lín", "en": "This is Xiaolin."}, {"number": 76, "speaker": "莱奥", "zh": "你好，小琳！", "py": "nǐ hǎo ， xiǎo lín", "en": "Hello, Xiaolin!"}, {"number": 77, "speaker": "小琳", "zh": "你好，莱奥！", "py": "nǐ hǎo ， lái ào", "en": "Hello, Leo!"}, {"number": 78, "speaker": "莱奥", "zh": "很高兴认识你。", "py": "hěn gāo xìng rèn shi nǐ", "en": "Nice to meet you."}, {"number": 79, "speaker": "小琳", "zh": "我也是。", "py": "wǒ yě shì", "en": "Nice to meet you too."}, {"number": 80, "speaker": "莱奥", "zh": "上次听大伟说，你有事，没时间来。", "py": "shàng cì tīng dà wěi shuō ， nǐ yǒu shì ， méi shí jiān lái", "en": "Last time Dawei said you were busy and couldn't come."}, {"number": 81, "speaker": "小琳", "zh": "对不起，上次我有事。", "py": "duì bu qǐ ， shàng cì wǒ yǒu shì", "en": "Sorry, I was busy last time."}, {"number": 82, "speaker": "莱奥", "zh": "没关系。", "py": "méi guān xi", "en": "It's OK."}, {"number": 83, "speaker": "大伟", "zh": "那我们一起收拾店吧！", "py": "nà wǒ men yì qǐ shōu shi diàn ba", "en": "Then let's tidy the shop together!"}, {"number": 84, "speaker": "莱奥", "zh": "好！", "py": "hǎo", "en": "OK!"}, {"number": 85, "speaker": "小琳", "zh": "需要我做什么？", "py": "xū yào wǒ zuò shén me", "en": "What do you need me to do?"}, {"number": 86, "speaker": "莱奥", "zh": "你们先看看吧。", "py": "nǐ men xiān kàn kan ba", "en": "Have a look first."}, {"number": 87, "speaker": "大伟", "zh": "莱奥，我来帮你搬东西！", "py": "lái ào ， wǒ lái bāng nǐ bān dōng xi", "en": "Leo, let me help you move things!"}, {"number": 88, "speaker": "莱奥", "zh": "好，谢谢你！", "py": "hǎo ， xiè xie nǐ", "en": "OK, thank you!"}, {"number": 89, "speaker": "李波", "zh": "莱奥，你的收款码呢？", "py": "lái ào ， nǐ de shōu kuǎn mǎ ne", "en": "Leo, where's your payment QR code?"}, {"number": 90, "speaker": "莱奥", "zh": "收款码？什么收款码？", "py": "shōu kuǎn mǎ ？ shén me shōu kuǎn mǎ", "en": "Payment code? What payment code?"}, {"number": 91, "speaker": "李波", "zh": "你没有收款码吗？", "py": "nǐ méi yǒu shōu kuǎn mǎ ma", "en": "You don't have a payment code?"}, {"number": 92, "speaker": "莱奥", "zh": "没有啊。", "py": "méi yǒu a", "en": "No."}, {"number": 93, "speaker": "李波", "zh": "那客人怎么付钱？", "py": "nà kè rén zěn me fù qián", "en": "Then how do customers pay?"}, {"number": 94, "speaker": "莱奥", "zh": "用现金啊。", "py": "yòng xiàn jīn a", "en": "With cash."}, {"number": 95, "speaker": "李波", "zh": "现在很多人不用现金了。", "py": "xiàn zài hěn duō rén bú yòng xiàn jīn le", "en": "Nowadays many people don't use cash."}, {"number": 96, "speaker": "莱奥", "zh": "不用现金？", "py": "bú yòng xiàn jīn", "en": "Not use cash?"}, {"number": 97, "speaker": "李波", "zh": "对，用手机付钱。", "py": "duì ， yòng shǒu jī fù qián", "en": "Right, they pay by phone."}, {"number": 98, "speaker": "莱奥", "zh": "手机也能付钱？", "py": "shǒu jī yě néng fù qián", "en": "You can pay by phone too?"}, {"number": 99, "speaker": "李波", "zh": "当然！你要有一个收款码。", "py": "dāng rán ！ nǐ yào yǒu yí gè shōu kuǎn mǎ", "en": "Of course! You need a payment QR code."}, {"number": 100, "speaker": "莱奥", "zh": "收款码怎么做？", "py": "shōu kuǎn mǎ zěn me zuò", "en": "How do I get a payment code?"}, {"number": 101, "speaker": "李波", "zh": "我来帮你。", "py": "wǒ lái bāng nǐ", "en": "I'll help you."}, {"number": 102, "speaker": "莱奥", "zh": "太好了，谢谢你！", "py": "tài hǎo le ， xiè xie nǐ", "en": "Great, thank you!"}, {"number": 103, "speaker": "李波", "zh": "不用客气！", "py": "bú yòng kè qi", "en": "You're welcome!"}, {"number": 104, "speaker": "房东阿姨", "zh": "莱奥，你在店里吗？", "py": "lái ào ， nǐ zài diàn lǐ ma", "en": "Leo, are you in the shop?"}, {"number": 105, "speaker": "莱奥", "zh": "在，阿姨，你来了！", "py": "zài ， ā yí ， nǐ lái le", "en": "Yes, auntie, you're here!"}, {"number": 106, "speaker": "房东阿姨", "zh": "我带一个人来认识你。", "py": "wǒ dài yí gè rén lái rèn shi nǐ", "en": "I brought someone to meet you."}, {"number": 107, "speaker": "莱奥", "zh": "你好！", "py": "nǐ hǎo", "en": "Hello!"}, {"number": 108, "speaker": "杨阿姨", "zh": "你好，莱奥！", "py": "nǐ hǎo ， lái ào", "en": "Hello, Leo!"}, {"number": 109, "speaker": "房东阿姨", "zh": "这是杨阿姨，以后她在店里帮你。", "py": "zhè shì yáng ā yí ， yǐ hòu tā zài diàn lǐ bāng nǐ", "en": "This is Aunt Yang. From now on she'll help you in the shop."}, {"number": 110, "speaker": "莱奥", "zh": "太好了！", "py": "tài hǎo le", "en": "Great!"}, {"number": 111, "speaker": "杨阿姨", "zh": "我每天来打扫卫生。", "py": "wǒ měi tiān lái dǎ sǎo wèi shēng", "en": "I'll come every day to clean."}, {"number": 112, "speaker": "莱奥", "zh": "好，谢谢杨阿姨！", "py": "hǎo ， xiè xie yáng ā yí", "en": "OK, thank you Aunt Yang!"}, {"number": 113, "speaker": "房东阿姨", "zh": "杨阿姨会扫地、擦桌子，也会洗杯子。", "py": "yáng ā yí huì sǎo dì ， cā zhuō zi ， yě huì xǐ bēi zi", "en": "Aunt Yang can sweep the floor, wipe the tables and wash the cups."}, {"number": 114, "speaker": "莱奥", "zh": "好，这些都需要。", "py": "hǎo ， zhè xiē dōu xū yào", "en": "OK, we need all of that."}, {"number": 115, "speaker": "杨阿姨", "zh": "我每天都来吗？", "py": "wǒ měi tiān dōu lái ma", "en": "Do I come every day?"}, {"number": 116, "speaker": "莱奥", "zh": "对，每天来。", "py": "duì ， měi tiān lái", "en": "Yes, every day."}, {"number": 117, "speaker": "杨阿姨", "zh": "那几点上班？", "py": "nà jǐ diǎn shàng bān", "en": "Then what time do I start?"}, {"number": 118, "speaker": "莱奥", "zh": "早上八点，可以吗？", "py": "zǎo shang bā diǎn ， kě yǐ ma", "en": "Eight in the morning, is that OK?"}, {"number": 119, "speaker": "杨阿姨", "zh": "可以。几点下班？", "py": "kě yǐ 。 jǐ diǎn xià bān", "en": "OK. What time do I finish?"}, {"number": 120, "speaker": "莱奥", "zh": "下午五点。", "py": "xià wǔ wǔ diǎn", "en": "Five in the afternoon."}, {"number": 121, "speaker": "杨阿姨", "zh": "好，没问题。", "py": "hǎo ， méi wèn tí", "en": "OK, no problem."}, {"number": 122, "speaker": "莱奥", "zh": "以后就麻烦你了。", "py": "yǐ hòu jiù má fan nǐ le", "en": "I'll be counting on you from now on."}, {"number": 123, "speaker": "杨阿姨", "zh": "没事。", "py": "méi shì", "en": "It's nothing."}, {"number": 124, "speaker": "小琳", "zh": "莱奥，你的红包准备好了吗？", "py": "lái ào ， nǐ de hóng bāo zhǔn bèi hǎo le ma", "en": "Leo, have you got the red envelopes ready?"}, {"number": 125, "speaker": "莱奥", "zh": "红包？什么红包？", "py": "hóng bāo ？ shén me hóng bāo", "en": "Red envelopes? What red envelopes?"}, {"number": 126, "speaker": "小琳", "zh": "啊？你不知道吗？", "py": "a ？ nǐ bù zhī dào ma", "en": "What? You don't know?"}, {"number": 127, "speaker": "莱奥", "zh": "不知道。怎么了？", "py": "bù zhī dào 。 zěn me le", "en": "No. What is it?"}, {"number": 128, "speaker": "小琳", "zh": "有些中国老板开业的时候，会给员工发红包。", "py": "yǒu xiē zhōng guó lǎo bǎn kāi yè de shí hou ， huì gěi yuán gōng fā hóng bāo", "en": "Some Chinese bosses give red envelopes to their staff when they open a shop."}, {"number": 129, "speaker": "莱奥", "zh": "给谁发？", "py": "gěi shuí fā", "en": "Who do they give them to?"}, {"number": 130, "speaker": "小琳", "zh": "比如给我，还有杨阿姨。", "py": "bǐ rú gěi wǒ ， hái yǒu yáng ā yí", "en": "For example me, and Aunt Yang."}, {"number": 131, "speaker": "莱奥", "zh": "哦！原来开业还有红包啊！", "py": "ò ！ yuán lái kāi yè hái yǒu hóng bāo a", "en": "Oh! So opening a shop also means red envelopes!"}, {"number": 132, "speaker": "小琳", "zh": "对，你准备好了吗？", "py": "duì ， nǐ zhǔn bèi hǎo le ma", "en": "Right. Are you ready?"}, {"number": 133, "speaker": "莱奥", "zh": "还没有，我要想一想。", "py": "hái méi yǒu ， wǒ yào xiǎng yì xiǎng", "en": "Not yet, I need to think about it."}, {"number": 134, "speaker": "小琳", "zh": "对了，你选好开业的日子了吗？", "py": "duì le ， nǐ xuǎn hǎo kāi yè de rì zi le ma", "en": "By the way, have you chosen the opening day?"}, {"number": 135, "speaker": "莱奥", "zh": "选日子？为什么？", "py": "xuǎn rì zi ？ wèi shén me", "en": "Choose a day? Why?"}, {"number": 136, "speaker": "小琳", "zh": "有些中国人开店前，会先选一个好日子。", "py": "yǒu xiē zhōng guó rén kāi diàn qián ， huì xiān xuǎn yí gè hǎo rì zi", "en": "Some Chinese people first pick a good day before opening a shop."}, {"number": 137, "speaker": "莱奥", "zh": "为什么要选好日子？", "py": "wèi shén me yào xuǎn hǎo rì zi", "en": "Why pick a good day?"}, {"number": 138, "speaker": "小琳", "zh": "大家都希望开业顺利。", "py": "dà jiā dōu xī wàng kāi yè shùn lì", "en": "Everyone hopes the opening goes smoothly."}, {"number": 139, "speaker": "莱奥", "zh": "哦，原来是这样。", "py": "ò ， yuán lái shì zhè yàng", "en": "Oh, I see."}, {"number": 140, "speaker": "小琳", "zh": "对了，你喜欢什么祝福语？", "py": "duì le ， nǐ xǐ huan shén me zhù fú yǔ", "en": "By the way, what blessing do you like?"}, {"number": 141, "speaker": "莱奥", "zh": "祝福语？怎么了？", "py": "zhù fú yǔ ？ zěn me le", "en": "Blessing? What about it?"}, {"number": 142, "speaker": "小琳", "zh": "开业那天，你的好朋友们会送花篮。", "py": "kāi yè nà tiān ， nǐ de hǎo péng you men huì sòng huā lán", "en": "On the opening day, your good friends will send flower baskets."}, {"number": 143, "speaker": "莱奥", "zh": "真的吗？他们要送花篮？", "py": "zhēn de ma ？ tā men yào sòng huā lán", "en": "Really? They'll send flower baskets?"}, {"number": 144, "speaker": "小琳", "zh": "对呀！花篮上还会写祝福语。", "py": "duì ya ！ huā lán shàng hái huì xiě zhù fú yǔ", "en": "Yes! And blessings are written on the baskets."}, {"number": 145, "speaker": "莱奥", "zh": "那我喜欢……", "py": "nà wǒ xǐ huan", "en": "Then I like..."}, {"number": 146, "speaker": "小琳", "zh": "哈哈，你想好了吗？", "py": "hā ha ， nǐ xiǎng hǎo le ma", "en": "Haha, have you thought it through?"}, {"number": 147, "speaker": "莱奥", "zh": "我还不知道写什么好。", "py": "wǒ hái bù zhī dào xiě shén me hǎo", "en": "I still don't know what to write."}, {"number": 148, "speaker": "小琳", "zh": "没关系，到时候你就知道了。", "py": "méi guān xi ， dào shí hou nǐ jiù zhī dào le", "en": "It's OK. You'll know when the time comes."}, {"number": 149, "speaker": "莱奥", "zh": "原来开业还有这么多事情！", "py": "yuán lái kāi yè hái yǒu zhè me duō shì qing", "en": "So opening a shop involves so many things!"}, {"number": 150, "speaker": "小琳", "zh": "慢慢来，我们一起准备。", "py": "màn màn lái ， wǒ men yì qǐ zhǔn bèi", "en": "Take it easy, we'll prepare together."}, {"number": 151, "speaker": "莱奥", "zh": "好！", "py": "hǎo", "en": "OK!"}]};
+const AUDIO_BASE = "audio/ep02/";
+
+/* 第二集发布后，只需填写 YouTube 视频 ID；频道链接填入频道主页和订阅链接 */
+const YOUTUBE_VIDEO_ID = "";
+const YOUTUBE_WATCH_URL = "";
+const YOUTUBE_SUBSCRIBE_URL = "";
+
+const videoFrame = document.getElementById("videoFrame");
+if (YOUTUBE_VIDEO_ID.trim()) {
+  videoFrame.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(YOUTUBE_VIDEO_ID.trim())}" title="Leo in Shenyang Episode 02" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+}
+const watchLink = document.getElementById("watchOnYoutube");
+const subscribeLink = document.getElementById("subscribeChannel");
+if (YOUTUBE_WATCH_URL.trim()) {
+  watchLink.href = YOUTUBE_WATCH_URL;
+  watchLink.hidden = false;
+}
+if (YOUTUBE_SUBSCRIBE_URL.trim()) {
+  subscribeLink.href = YOUTUBE_SUBSCRIBE_URL;
+  subscribeLink.hidden = false;
+}
+
+/* 请把下面5个文件名替换成你上传到 materials/ep02/ 的真实PDF文件名 */
+const MATERIALS = [
+  {label:"学习资料 1 · PDF", file:"REPLACE_WITH_PDF_1.pdf"},
+  {label:"学习资料 2 · PDF", file:"REPLACE_WITH_PDF_2.pdf"},
+  {label:"学习资料 3 · PDF", file:"REPLACE_WITH_PDF_3.pdf"},
+  {label:"学习资料 4 · PDF", file:"REPLACE_WITH_PDF_4.pdf"},
+  {label:"学习资料 5 · PDF", file:"REPLACE_WITH_PDF_5.pdf"}
+];
+
+const materialLinks = document.getElementById("materialLinks");
+MATERIALS.forEach(item => {
+  const a = document.createElement("a");
+  a.className = "material-link";
+  a.href = "materials/ep02/" + item.file;
+  a.textContent = item.label;
+  a.target = "_blank";
+  a.rel = "noopener";
+  materialLinks.appendChild(a);
+});
+
+const lesson = document.getElementById("lesson");
+const sceneNav = document.getElementById("sceneNav");
+let showPinyin = true;
+let playbackRate = 1;
+let currentAudio = null;
+let currentButton = null;
+
+function stopAudio(){
+  if(currentAudio){currentAudio.pause();currentAudio.currentTime=0;currentAudio=null;}
+  if(currentButton){currentButton.classList.remove("playing");currentButton.textContent="▶";currentButton=null;}
+}
+function setRate(rate){
+  playbackRate=rate;
+  document.getElementById("slowBtn").classList.toggle("active",rate===0.75);
+  document.getElementById("normalBtn").classList.toggle("active",rate===1);
+  if(currentAudio) currentAudio.playbackRate=rate;
+}
+function playSentence(number, button){
+  stopAudio();
+  const audio = new Audio(AUDIO_BASE + number + ".mp3");
+  audio.playbackRate=playbackRate;
+  currentAudio=audio;currentButton=button;
+  button.classList.add("playing");button.textContent="Ⅱ";
+  audio.addEventListener("ended",stopAudio);
+  audio.addEventListener("error",()=>{
+    stopAudio();
+    alert("音频暂时无法播放，请检查文件是否已上传："+AUDIO_BASE+number+".mp3");
+  },{once:true});
+  audio.play().catch(()=>{
+    stopAudio();
+    alert("音频暂时无法播放，请检查网络或音频文件路径。");
+  });
+}
+
+DATA.scenes.forEach((scene,index)=>{
+  const section=document.createElement("section");
+  section.className="scene";
+  section.id="scene-"+(index+1);
+  const head=document.createElement("div");
+  head.className="scene-head";
+  head.innerHTML=`<div class="scene-kicker">SCENE ${index+1}</div>
+    <div class="scene-title">${escapeHTML(scene.title)}</div>
+    <div class="scene-en">${escapeHTML(scene.en_title)}</div>
+    <p class="scene-desc">${escapeHTML(scene.description)}<br>${escapeHTML(scene.en_description)}</p>`;
+  section.appendChild(head);
+  const list=document.createElement("div");list.className="sentences";
+  const startNumber = index===0 ? 1 : DATA.scenes.slice(0,index).reduce((sum,s)=>sum+s.count,0)+1;
+  const endNumber = index===DATA.scenes.length-1 ? 151 : null;
+  // Sentence boundaries are determined by the original scene headings.
+  const sceneStartLine = DATA.scenes[index].start;
+  const sceneEndLine = index===DATA.scenes.length-1 ? 152 : DATA.scenes[index+1].start;
+  const sceneSentences = DATA.sentences.filter(s=>s.number>=scene.startSentence && s.number<=scene.endSentence);
+  sceneSentences.forEach(item=>{
+    const row=document.createElement("div");row.className="sentence";
+    row.innerHTML=`<div class="num">${item.number}</div>
+      <div class="sentence-content">
+        <div class="zh"><span class="speaker">${escapeHTML(item.speaker)}：</span>${escapeHTML(item.zh)}</div>
+        <div class="pinyin">${escapeHTML(item.py)}</div>
+        <div class="english">${escapeHTML(item.en)}</div>
+      </div>
+      <button class="play" type="button" aria-label="播放第${item.number}句音频">▶</button>`;
+    row.querySelector(".play").addEventListener("click",e=>playSentence(item.number,e.currentTarget));
+    list.appendChild(row);
+  });
+  section.appendChild(list);lesson.appendChild(section);
+  const nav=document.createElement("a");nav.href="#"+section.id;nav.textContent=`${index+1}. ${scene.shortTitle}`;sceneNav.appendChild(nav);
+});
+
+function escapeHTML(value){
+  return String(value??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+}
+document.getElementById("pinyinToggle").addEventListener("click",()=>{
+  showPinyin=!showPinyin;
+  document.querySelectorAll(".pinyin").forEach(el=>el.classList.toggle("hidden",!showPinyin));
+  document.getElementById("pinyinToggle").textContent=showPinyin?"隐藏拼音":"显示拼音";
+});
+document.getElementById("slowBtn").addEventListener("click",()=>setRate(0.75));
+document.getElementById("normalBtn").addEventListener("click",()=>setRate(1));
+document.getElementById("stopBtn").addEventListener("click",stopAudio);
+</script>
+</body>
+</html>
