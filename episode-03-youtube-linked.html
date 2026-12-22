@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Learn Chinese with Leo in Shenyang. HSK 2 slow Chinese listening and conversation practice, with pinyin, English translations, sentence-by-sentence audio and free study materials.">
+<title>Leo in Shenyang · Episode 03 | OpenDoorChinese</title>
+<style>
+:root{--ink:#24313b;--muted:#71808b;--line:#e7ecef;--paper:#fff;--soft:#f5f8f8;--green:#247c69;--green-soft:#eaf5f1;--gold:#b77b35}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f5f7f7;color:var(--ink);font-family:Arial,"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.65}
+a{color:inherit}
+.wrap{width:min(980px,calc(100% - 32px));margin:0 auto}
+header{padding:36px 0 25px;background:#fff;border-bottom:1px solid var(--line)}
+.brand{font-size:12px;letter-spacing:2px;color:var(--green);font-weight:700}
+h1{font-size:clamp(25px,4vw,36px);line-height:1.25;margin:10px 0 7px}
+.subtitle{color:var(--muted);font-size:15px}
+.meta{display:flex;gap:9px;flex-wrap:wrap;margin-top:17px}
+.pill{font-size:12px;color:#50616b;background:var(--soft);border:1px solid var(--line);border-radius:30px;padding:5px 11px}
+main{padding:24px 0 60px}
+.materials{background:#fff;border:1px solid #dce9e4;border-radius:14px;padding:18px 20px;margin-bottom:20px}
+.materials h2{font-size:17px;margin:0 0 4px}
+.materials p{font-size:13px;color:var(--muted);margin:0 0 13px}
+.material-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:9px}
+.material-link{display:block;text-decoration:none;text-align:center;padding:10px 12px;border:1px solid #d8e7e1;border-radius:9px;background:#fbfdfc;color:var(--green);font-size:13px;font-weight:600}
+.material-link:hover{background:var(--green-soft)}
+.video-section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 20px}
+.video-section h2{font-size:17px;margin:0 0 13px}
+.video-frame{width:100%;aspect-ratio:16/9;background:#17232b;border-radius:10px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.video-frame iframe{width:100%;height:100%;border:0}
+.video-placeholder{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#fff;text-align:center;padding:18px;background:linear-gradient(145deg,#263b43,#15252d)}
+.video-placeholder span{font-size:13px;color:#c5d1d5}
+.video-play{width:58px;height:58px;border-radius:50%;background:#fff;color:#247c69;display:grid;place-items:center;font-size:23px;padding-left:4px}
+.channel-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:13px}
+.channel-button{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border-radius:8px;padding:10px 16px;font-size:13px;font-weight:700}
+.watch-button{background:#f1f3f4;color:#34434b}
+.subscribe-button{background:#247c69;color:#fff}
+.channel-button[hidden]{display:none}
+.tools{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:12px;padding:11px 14px;margin:18px 0;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tools-label{font-size:13px;color:var(--muted);margin-right:auto}
+button{font:inherit;cursor:pointer}
+.control{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:8px;padding:7px 12px;font-size:13px}
+.control.active,.control.primary{background:var(--green);border-color:var(--green);color:#fff}
+.scene-nav{display:flex;gap:8px;overflow-x:auto;padding:3px 1px 13px;margin-bottom:12px}
+.scene-nav a{white-space:nowrap;text-decoration:none;font-size:12px;padding:7px 11px;border:1px solid var(--line);border-radius:30px;background:#fff;color:#586872}
+.scene-nav a:hover{border-color:var(--green);color:var(--green)}
+.scene{margin:0 0 22px;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;scroll-margin-top:90px}
+.scene-head{padding:17px 20px 14px;background:#fbfcfc;border-bottom:1px solid var(--line)}
+.scene-kicker{font-size:11px;letter-spacing:1.5px;color:var(--green);font-weight:700}
+.scene-title{font-size:19px;font-weight:700;margin:3px 0}
+.scene-en{font-size:13px;color:var(--muted)}
+.scene-desc{font-size:13px;color:#586872;margin:8px 0 0}
+.sentences{padding:3px 18px}
+.sentence{display:grid;grid-template-columns:42px 1fr auto;gap:12px;align-items:start;padding:15px 2px;border-bottom:1px solid #edf0f1}
+.sentence:last-child{border-bottom:0}
+.num{font-size:12px;color:#9aa5ab;padding-top:4px;font-variant-numeric:tabular-nums}
+.zh{font-size:18px;font-weight:600;line-height:1.5}
+.speaker{font-size:12px;color:var(--muted);font-weight:400;margin-right:6px}
+.pinyin{font-size:14px;color:#6b7d87;margin-top:4px}
+.pinyin.hidden{display:none}
+.english{font-size:13px;color:#64727b;margin-top:5px}
+.play{width:37px;height:37px;border:1px solid #d8e7e1;border-radius:50%;background:var(--green-soft);color:var(--green);font-size:16px;display:grid;place-items:center}
+.play:hover,.play.playing{background:var(--green);color:#fff}
+footer{text-align:center;padding:28px 12px 42px;color:var(--muted);font-size:12px}
+@media(max-width:600px){header{padding:27px 0 20px}.wrap{width:calc(100% - 22px)}.sentence{grid-template-columns:27px 1fr auto;gap:8px;padding:13px 0}.zh{font-size:17px}.sentences{padding:2px 12px}.scene-head{padding:15px}.tools{gap:7px}.control{padding:7px 9px}.tools-label{width:100%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">OPENDOORCHINESE</div>
+    <h1>莱奥在沈阳 · 第三集</h1>
+    <div class="subtitle">Leo in Shenyang · Episode 03 — Tomorrow, Soft Opening</div>
+    <div class="meta">
+      <span class="pill">HSK 2</span><span class="pill">6 Scenes</span><span class="pill">95 Sentences</span><span class="pill">Slow Chinese Listening &amp; Conversation</span>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="materials" id="study-materials">
+    <h2>Free Study Materials · 免费学习资料</h2>
+    <p>Download the study materials for this episode. All resources are free.</p>
+    <div class="material-links" id="materialLinks"></div>
+  </section>
+
+  <section class="video-section" id="episode-video">
+    <h2>Watch the Episode · 观看本集视频</h2>
+    <div class="video-frame" id="videoFrame">
+      <div class="video-placeholder">
+        <div class="video-play">▶</div>
+        <strong>Leo in Shenyang · Episode 03</strong>
+        <span>第三集视频发布后，将在这里直接播放。</span>
+      </div>
+    </div>
+    <div class="channel-actions" id="channelActions">
+      <a class="channel-button watch-button" id="watchOnYoutube" href="#" target="_blank" rel="noopener" hidden>▶ &nbsp; Watch on YouTube</a>
+      <a class="channel-button subscribe-button" id="subscribeChannel" href="#" target="_blank" rel="noopener" hidden>＋ &nbsp; Subscribe</a>
+    </div>
+  </section>
+
+  <div class="tools" aria-label="学习控制">
+    <span class="tools-label">Sentence-by-sentence practice · 逐句学习</span>
+    <button class="control active" id="pinyinToggle" type="button">隐藏拼音</button>
+    <button class="control" id="slowBtn" type="button">0.75× 慢速</button>
+    <button class="control active" id="normalBtn" type="button">1× 正常</button>
+    <button class="control" id="stopBtn" type="button">停止播放</button>
+  </div>
+
+  <nav class="scene-nav" id="sceneNav" aria-label="场景导航"></nav>
+  <div id="lesson"></div>
+</main>
+<footer>OpenDoorChinese · Learn Chinese through everyday stories and conversations.</footer>
+
+<script>
+const DATA = {"scenes":[{"title":"早餐摊・早上｜豆腐脑","en_title":"Breakfast stall · Morning | Tofu pudding","description":"早餐摊前，莱奥和爸爸坐下。","en_description":"At the breakfast stall, Leo and his dad sit down.","startSentence":1,"endSentence":22,"shortTitle":"豆腐脑"},{"title":"咖啡店・上午｜介绍小琳","en_title":"Coffee shop · Morning | Meeting Xiaolin","description":"莱奥带爸爸来到咖啡店。","en_description":"Leo brings his dad to the coffee shop.","startSentence":23,"endSentence":36,"shortTitle":"介绍小琳"},{"title":"水果摊・上午｜买水果","en_title":"Fruit stall · Morning | Buying fruit","description":"莱奥来到市场的水果摊。","en_description":"Leo comes to a fruit stall in the market.","startSentence":37,"endSentence":56,"shortTitle":"买水果"},{"title":"咖啡店门口・上午｜李波的建议","en_title":"Shop front · Morning | Li Bo's advice","description":"莱奥拿着水果回到店门口，遇见李波。","en_description":"Leo comes back with the fruit and meets Li Bo.","startSentence":57,"endSentence":69,"shortTitle":"李波的建议"},{"title":"咖啡店里・上午｜决定试营业","en_title":"Coffee shop · Morning | Deciding on a soft opening","description":"莱奥和小琳在店里检查东西。","en_description":"Leo and Xiaolin are checking things in the shop.","startSentence":70,"endSentence":81,"shortTitle":"决定试营业"},{"title":"咖啡店里・中午｜给大伟打电话","en_title":"Coffee shop · Noon | Calling Dawei","description":"莱奥给大伟打电话。","en_description":"Leo calls Dawei.","startSentence":82,"endSentence":95,"shortTitle":"给大伟打电话"}],"sentences":[{"number":1,"speaker":"早餐阿姨","zh":"你们吃点什么？","py":"nǐ men chī diǎn shén me","en":"What would you like to eat?"},{"number":2,"speaker":"莱奥","zh":"爸爸，你要什么？","py":"bà ba ， nǐ yào shén me","en":"Dad, what do you want?"},{"number":3,"speaker":"爸爸","zh":"这个是什么？","py":"zhè ge shì shén me","en":"What's this?"},{"number":4,"speaker":"早餐阿姨","zh":"这是豆腐脑。","py":"zhè shì dòu fu nǎo","en":"This is doufunao, tofu pudding."},{"number":5,"speaker":"爸爸","zh":"豆腐脑？我吃过。","py":"dòu fu nǎo ？ wǒ chī guo","en":"Tofu pudding? I've had it."},{"number":6,"speaker":"爸爸","zh":"可是看起来不一样。","py":"kě shì kàn qǐ lái bù yí yàng","en":"But it looks different."},{"number":7,"speaker":"早餐阿姨","zh":"这是北方的豆腐脑。","py":"zhè shì běi fāng de dòu fu nǎo","en":"This is the northern style."},{"number":8,"speaker":"爸爸","zh":"哦，我想尝尝。","py":"ò ， wǒ xiǎng cháng chang","en":"Oh, I'd like to try it."},{"number":9,"speaker":"早餐阿姨","zh":"好，来一份吗？","py":"hǎo ， lái yí fèn ma","en":"OK, one portion?"},{"number":10,"speaker":"爸爸","zh":"好，再加一根油条。","py":"hǎo ， zài jiā yì gēn yóu tiáo","en":"OK, and add one youtiao."},{"number":11,"speaker":"莱奥","zh":"我要包子和鸡蛋。","py":"wǒ yào bāo zi hé jī dàn","en":"I'll have steamed buns and an egg."},{"number":12,"speaker":"早餐阿姨","zh":"好，马上来。","py":"hǎo ， mǎ shàng lái","en":"OK, coming right up."},{"number":13,"speaker":"爸爸","zh":"啊？这个豆腐脑是咸的！","py":"a ？ zhè ge dòu fu nǎo shì xián de","en":"What? This tofu pudding is salty!"},{"number":14,"speaker":"莱奥","zh":"怎么了，爸爸？","py":"zěn me le ， bà ba","en":"What's wrong, Dad?"},{"number":15,"speaker":"早餐阿姨","zh":"我们北方的豆腐脑是咸的。","py":"wǒ men běi fāng de dòu fu nǎo shì xián de","en":"In the north, our tofu pudding is salty."},{"number":16,"speaker":"爸爸","zh":"哦，南方的是甜的？","py":"ò ， nán fāng de shì tián de","en":"Oh, is it sweet in the south?"},{"number":17,"speaker":"早餐阿姨","zh":"对，南方有甜的。","py":"duì ， nán fāng yǒu tián de","en":"Right, in the south there is a sweet version."},{"number":18,"speaker":"爸爸","zh":"我尝尝。","py":"wǒ cháng chang","en":"Let me have a taste."},{"number":19,"speaker":"莱奥","zh":"好吃吗？","py":"hǎo chī ma","en":"Is it good?"},{"number":20,"speaker":"爸爸","zh":"不错。","py":"bú cuò","en":"Not bad."},{"number":21,"speaker":"爸爸","zh":"谢谢阿姨。","py":"xiè xie ā yí","en":"Thank you, auntie."},{"number":22,"speaker":"早餐阿姨","zh":"不客气。","py":"bú kè qi","en":"You're welcome."},{"number":23,"speaker":"莱奥","zh":"爸爸，这里是我的咖啡店。","py":"bà ba ， zhè lǐ shì wǒ de kā fēi diàn","en":"Dad, this is my coffee shop."},{"number":24,"speaker":"爸爸","zh":"很好。","py":"hěn hǎo","en":"Very nice."},{"number":25,"speaker":"莱奥","zh":"爸爸，这是小琳。","py":"bà ba ， zhè shì xiǎo lín","en":"Dad, this is Xiaolin."},{"number":26,"speaker":"莱奥","zh":"小琳，这是我爸爸。","py":"xiǎo lín ， zhè shì wǒ bà ba","en":"Xiaolin, this is my dad."},{"number":27,"speaker":"小琳","zh":"叔叔，你好。","py":"shū shu ， nǐ hǎo","en":"Hello, uncle."},{"number":28,"speaker":"爸爸","zh":"你好，小琳。","py":"nǐ hǎo ， xiǎo lín","en":"Hello, Xiaolin."},{"number":29,"speaker":"爸爸","zh":"很高兴认识你。","py":"hěn gāo xìng rèn shi nǐ","en":"Nice to meet you."},{"number":30,"speaker":"小琳","zh":"我也很高兴认识你。","py":"wǒ yě hěn gāo xìng rèn shi nǐ","en":"Nice to meet you too."},{"number":31,"speaker":"爸爸","zh":"莱奥常常说你。","py":"lái ào cháng cháng shuō nǐ","en":"Leo often talks about you."},{"number":32,"speaker":"小琳","zh":"谢谢叔叔。","py":"xiè xie shū shu","en":"Thank you, uncle."},{"number":33,"speaker":"爸爸","zh":"莱奥需要你多帮忙。","py":"lái ào xū yào nǐ duō bāng máng","en":"Leo needs a lot of help from you."},{"number":34,"speaker":"小琳","zh":"好，没问题。","py":"hǎo ， méi wèn tí","en":"OK, no problem."},{"number":35,"speaker":"爸爸","zh":"莱奥，你去市场买些水果回来。","py":"lái ào ， nǐ qù shì chǎng mǎi xiē shuǐ guǒ huí lái","en":"Leo, go to the market and buy some fruit."},{"number":36,"speaker":"莱奥","zh":"好，我知道了。","py":"hǎo ， wǒ zhī dào le","en":"OK, got it."},{"number":37,"speaker":"水果摊主","zh":"你好！看看水果。","py":"nǐ hǎo ！ kàn kan shuǐ guǒ","en":"Hello! Have a look at the fruit."},{"number":38,"speaker":"莱奥","zh":"好，我买一些水果。","py":"hǎo ， wǒ mǎi yì xiē shuǐ guǒ","en":"OK, I'll buy some fruit."},{"number":39,"speaker":"水果摊主","zh":"这个很好吃。","py":"zhè ge hěn hǎo chī","en":"This one is very tasty."},{"number":40,"speaker":"莱奥","zh":"多少钱？","py":"duō shao qián","en":"How much?"},{"number":41,"speaker":"水果摊主","zh":"不贵。","py":"bú guì","en":"Not expensive."},{"number":42,"speaker":"莱奥","zh":"好，我要这些。","py":"hǎo ， wǒ yào zhè xiē","en":"OK, I'll take these."},{"number":43,"speaker":"水果摊主","zh":"好，给你。","py":"hǎo ， gěi nǐ","en":"OK, here you are."},{"number":44,"speaker":"水果摊主","zh":"一共三十块钱。","py":"yí gòng sān shí kuài qián","en":"Thirty yuan in total."},{"number":45,"speaker":"莱奥","zh":"给你钱。","py":"gěi nǐ qián","en":"Here's the money."},{"number":46,"speaker":"水果摊主","zh":"好，收到了。","py":"hǎo ， shōu dào le","en":"Okay, got it."},{"number":47,"speaker":"莱奥","zh":"谢谢。","py":"xiè xie","en":"Thank you."},{"number":48,"speaker":"莱奥","zh":"啊，苹果！","py":"a ， píng guǒ","en":"Ah, apples!"},{"number":49,"speaker":"莱奥","zh":"我想吃一个。","py":"wǒ xiǎng chī yí gè","en":"I'd like to eat one."},{"number":50,"speaker":"水果摊主","zh":"是呀。要吗？","py":"shì ya 。 yào ma","en":"Yes. Do you want one?"},{"number":51,"speaker":"莱奥","zh":"老板，我可以买一个苹果吗？","py":"lǎo bǎn ， wǒ kě yǐ mǎi yí gè píng guǒ ma","en":"Boss, can I buy just one apple?"},{"number":52,"speaker":"水果摊主","zh":"一个不卖。","py":"yí gè bú mài","en":"We don't sell just one."},{"number":53,"speaker":"莱奥","zh":"为什么？","py":"wèi shén me","en":"Why?"},{"number":54,"speaker":"水果摊主","zh":"一个够干啥的？送给你了！","py":"yí gè gòu gàn shá de ？ sòng gěi nǐ le","en":"What's one good for? I'll just give it to you!"},{"number":55,"speaker":"莱奥","zh":"真的吗？不要钱？","py":"zhēn de ma ？ bú yào qián","en":"Really? For free?"},{"number":56,"speaker":"水果摊主","zh":"吃好再来！","py":"chī hǎo zài lái","en":"Come again after you enjoy it!"},{"number":57,"speaker":"李波","zh":"莱奥，回来啦。","py":"lái ào ， huí lái la","en":"Leo, you're back."},{"number":58,"speaker":"莱奥","zh":"是啊，刚买了些水果。","py":"shì a ， gāng mǎi le xiē shuǐ guǒ","en":"Yes, I just bought some fruit."},{"number":59,"speaker":"李波","zh":"店里都准备好了吗？","py":"diàn lǐ dōu zhǔn bèi hǎo le ma","en":"Is everything ready in the shop?"},{"number":60,"speaker":"莱奥","zh":"还没有，还差一点。","py":"hái méi yǒu ， hái chà yì diǎn","en":"Not yet, still a little to go."},{"number":61,"speaker":"李波","zh":"那你什么时候开业？","py":"nà nǐ shén me shí hou kāi yè","en":"So when will you open?"},{"number":62,"speaker":"莱奥","zh":"我还没定。","py":"wǒ hái méi dìng","en":"I haven't decided yet."},{"number":63,"speaker":"李波","zh":"开业要挑个好日子。","py":"kāi yè yào tiāo gè hǎo rì zi","en":"You should pick a good day to open."},{"number":64,"speaker":"莱奥","zh":"对，小琳也跟我说过。","py":"duì ， xiǎo lín yě gēn wǒ shuō guo","en":"Right, Xiaolin told me that too."},{"number":65,"speaker":"李波","zh":"你可以先试营业。","py":"nǐ kě yǐ xiān shì yíng yè","en":"You can do a soft opening first."},{"number":66,"speaker":"莱奥","zh":"也是不错的选择。","py":"yě shì bú cuò de xuǎn zé","en":"That's not a bad option."},{"number":67,"speaker":"李波","zh":"先检查一下，看看哪里还没做好。","py":"xiān jiǎn chá yí xià ， kàn kan nǎ lǐ hái méi zuò hǎo","en":"Check things first, see what isn't ready yet."},{"number":68,"speaker":"莱奥","zh":"谢谢李哥！","py":"xiè xie lǐ gē","en":"Thanks, Brother Li!"},{"number":69,"speaker":"李波","zh":"客气！有需要帮忙就说话。","py":"kè qi ！ yǒu xū yào bāng máng jiù shuō huà","en":"Don't mention it! Tell me if you need help."},{"number":70,"speaker":"莱奥","zh":"小琳，我有一个决定。","py":"xiǎo lín ， wǒ yǒu yí gè jué dìng","en":"Xiaolin, I've made a decision."},{"number":71,"speaker":"小琳","zh":"什么决定？","py":"shén me jué dìng","en":"What decision?"},{"number":72,"speaker":"莱奥","zh":"明天，我们试营业。","py":"míng tiān ， wǒ men shì yíng yè","en":"Tomorrow, we do a soft opening."},{"number":73,"speaker":"小琳","zh":"明天？这么快呀！","py":"míng tiān ？ zhè me kuài ya","en":"Tomorrow? That's so soon!"},{"number":74,"speaker":"莱奥","zh":"嗯，我想先试几天。","py":"èn ， wǒ xiǎng xiān shì jǐ tiān","en":"Yeah, I want to try for a few days first."},{"number":75,"speaker":"小琳","zh":"好啊！那今天还有很多事情要做。","py":"hǎo a ！ nà jīn tiān hái yǒu hěn duō shì qing yào zuò","en":"OK! Then we have a lot to do today."},{"number":76,"speaker":"莱奥","zh":"对，我们再检查店里的东西。","py":"duì ， wǒ men zài jiǎn chá diàn lǐ de dōng xi","en":"Right, let's check the things in the shop again."},{"number":77,"speaker":"小琳","zh":"桌子、椅子都检查过了。","py":"zhuō zi ， yǐ zi dōu jiǎn chá guo le","en":"The tables and chairs have been checked."},{"number":78,"speaker":"莱奥","zh":"咖啡机呢？你看了吗？","py":"kā fēi jī ne ？ nǐ kàn le ma","en":"What about the coffee machine? Did you look at it?"},{"number":79,"speaker":"小琳","zh":"看过了，没问题。","py":"kàn guo le ， méi wèn tí","en":"Yes, no problem."},{"number":80,"speaker":"莱奥","zh":"好，那我们再看看其他东西。","py":"hǎo ， nà wǒ men zài kàn kan qí tā dōng xi","en":"OK, then let's look at the other things."},{"number":81,"speaker":"小琳","zh":"行，我来检查，你也别闲着呀！","py":"xíng ， wǒ lái jiǎn chá ， nǐ yě bié xián zhe ya","en":"OK, I'll check, and don't just stand around!"},{"number":82,"speaker":"莱奥","zh":"大伟，是我。","py":"dà wěi ， shì wǒ","en":"Dawei, it's me."},{"number":83,"speaker":"大伟","zh":"莱奥，怎么了？","py":"lái ào ， zěn me le","en":"Leo, what's up?"},{"number":84,"speaker":"莱奥","zh":"明天我的咖啡店试营业。","py":"míng tiān wǒ de kā fēi diàn shì yíng yè","en":"Tomorrow my coffee shop has a soft opening."},{"number":85,"speaker":"大伟","zh":"真的吗？太好了！","py":"zhēn de ma ？ tài hǎo le","en":"Really? That's great!"},{"number":86,"speaker":"莱奥","zh":"你明天有时间吗？","py":"nǐ míng tiān yǒu shí jiān ma","en":"Do you have time tomorrow?"},{"number":87,"speaker":"大伟","zh":"有啊！我现在就去买花篮。","py":"yǒu a ！ wǒ xiàn zài jiù qù mǎi huā lán","en":"Yes! I'll go and buy flower baskets right now."},{"number":88,"speaker":"莱奥","zh":"买花篮？是试营业。","py":"mǎi huā lán ？ shì shì yíng yè","en":"Flower baskets? It's a soft opening."},{"number":89,"speaker":"大伟","zh":"对对，我错了。","py":"duì duì ， wǒ cuò le","en":"Right, right, my mistake."},{"number":90,"speaker":"莱奥","zh":"明天需要你过来帮忙。","py":"míng tiān xū yào nǐ guò lái bāng máng","en":"I need you to come and help tomorrow."},{"number":91,"speaker":"大伟","zh":"没问题，肯定到！","py":"méi wèn tí ， kěn dìng dào","en":"No problem, I'll definitely be there!"},{"number":92,"speaker":"莱奥","zh":"就是帮忙增加人气。","py":"jiù shì bāng máng zēng jiā rén qì","en":"Just to help attract more customers."},{"number":93,"speaker":"大伟","zh":"我还可以带我朋友去。","py":"wǒ hái kě yǐ dài wǒ péng you qù","en":"I can bring my friends too."},{"number":94,"speaker":"莱奥","zh":"那就太好了，谢谢你！","py":"nà jiù tài hǎo le ， xiè xie nǐ","en":"That would be great, thank you!"},{"number":95,"speaker":"大伟","zh":"客气什么！明天见","py":"kè qi shén me ！ míng tiān jiàn","en":"Don't mention it! See you tomorrow."}]};
+const AUDIO_BASE = "audio/ep03/";
+
+/* 第三集视频发布后，填写 YouTube 视频 ID 和观看链接；频道订阅链接保持不变。 */
+const YOUTUBE_VIDEO_ID = "GRBxc0HcW7E";
+const YOUTUBE_WATCH_URL = "https://youtu.be/GRBxc0HcW7E";
+const YOUTUBE_SUBSCRIBE_URL = "https://www.youtube.com/@OpenDoorChinese?sub_confirmation=1";
+
+const videoFrame = document.getElementById("videoFrame");
+if (YOUTUBE_VIDEO_ID.trim()) {
+  videoFrame.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(YOUTUBE_VIDEO_ID.trim())}" title="Leo in Shenyang Episode 03" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+}
+const watchLink = document.getElementById("watchOnYoutube");
+const subscribeLink = document.getElementById("subscribeChannel");
+if (YOUTUBE_WATCH_URL.trim()) {
+  watchLink.href = YOUTUBE_WATCH_URL;
+  watchLink.hidden = false;
+}
+if (YOUTUBE_SUBSCRIBE_URL.trim()) {
+  subscribeLink.href = YOUTUBE_SUBSCRIBE_URL;
+  subscribeLink.hidden = false;
+}
+
+/* 第三集学习资料 */
+const MATERIALS = [
+  {label:"学习资料 1 · PDF", file:"01_剧本文稿.pdf"},
+  {label:"学习资料 2 · PDF", file:"02_重点生词表.pdf"},
+  {label:"学习资料 3 · PDF", file:"03_本集语法要点.pdf"},
+  {label:"学习资料 4 · PDF", file:"04_阅读理解_小故事.pdf"},
+  {label:"学习资料 5 · PDF", file:"05_课后练习+参考答案.pdf"}
+];
+const materialLinks = document.getElementById("materialLinks");
+MATERIALS.forEach(item => {
+  const a = document.createElement("a");
+  a.className = "material-link";
+  a.href = "materials/ep03/" + item.file;
+  a.textContent = item.label;
+  a.target = "_blank";
+  a.rel = "noopener";
+  materialLinks.appendChild(a);
+});
+
+const lesson = document.getElementById("lesson");
+const sceneNav = document.getElementById("sceneNav");
+let showPinyin = true;
+let playbackRate = 1;
+let currentAudio = null;
+let currentButton = null;
+
+function stopAudio(){
+  if(currentAudio){currentAudio.pause();currentAudio.currentTime=0;currentAudio=null;}
+  if(currentButton){currentButton.classList.remove("playing");currentButton.textContent="▶";currentButton=null;}
+}
+function setRate(rate){
+  playbackRate=rate;
+  document.getElementById("slowBtn").classList.toggle("active",rate===0.75);
+  document.getElementById("normalBtn").classList.toggle("active",rate===1);
+  if(currentAudio) currentAudio.playbackRate=rate;
+}
+function playSentence(number, button){
+  stopAudio();
+  const audio = new Audio(AUDIO_BASE + number + ".mp3");
+  audio.playbackRate=playbackRate;
+  currentAudio=audio;currentButton=button;
+  button.classList.add("playing");button.textContent="Ⅱ";
+  audio.addEventListener("ended",stopAudio);
+  audio.addEventListener("error",()=>{
+    stopAudio();
+    alert("音频暂时无法播放，请检查文件是否已上传："+AUDIO_BASE+number+".mp3");
+  },{once:true});
+  audio.play().catch(()=>{
+    stopAudio();
+    alert("音频暂时无法播放，请检查网络或音频文件路径。");
+  });
+}
+
+DATA.scenes.forEach((scene,index)=>{
+  const section=document.createElement("section");
+  section.className="scene";
+  section.id="scene-"+(index+1);
+  const head=document.createElement("div");
+  head.className="scene-head";
+  head.innerHTML=`<div class="scene-kicker">SCENE ${index+1}</div>
+    <div class="scene-title">${escapeHTML(scene.title)}</div>
+    <div class="scene-en">${escapeHTML(scene.en_title)}</div>
+    <p class="scene-desc">${escapeHTML(scene.description)}<br>${escapeHTML(scene.en_description)}</p>`;
+  section.appendChild(head);
+  const list=document.createElement("div");list.className="sentences";
+  const sceneSentences = DATA.sentences.filter(s=>s.number>=scene.startSentence && s.number<=scene.endSentence);
+  sceneSentences.forEach(item=>{
+    const row=document.createElement("div");row.className="sentence";
+    row.innerHTML=`<div class="num">${item.number}</div>
+      <div class="sentence-content">
+        <div class="zh"><span class="speaker">${escapeHTML(item.speaker)}：</span>${escapeHTML(item.zh)}</div>
+        <div class="pinyin">${escapeHTML(item.py)}</div>
+        <div class="english">${escapeHTML(item.en)}</div>
+      </div>
+      <button class="play" type="button" aria-label="播放第${item.number}句音频">▶</button>`;
+    row.querySelector(".play").addEventListener("click",e=>playSentence(item.number,e.currentTarget));
+    list.appendChild(row);
+  });
+  section.appendChild(list);lesson.appendChild(section);
+  const nav=document.createElement("a");nav.href="#"+section.id;nav.textContent=`${index+1}. ${scene.shortTitle}`;sceneNav.appendChild(nav);
+});
+
+function escapeHTML(value){
+  return String(value??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+}
+document.getElementById("pinyinToggle").addEventListener("click",()=>{
+  showPinyin=!showPinyin;
+  document.querySelectorAll(".pinyin").forEach(el=>el.classList.toggle("hidden",!showPinyin));
+  document.getElementById("pinyinToggle").textContent=showPinyin?"隐藏拼音":"显示拼音";
+});
+document.getElementById("slowBtn").addEventListener("click",()=>setRate(0.75));
+document.getElementById("normalBtn").addEventListener("click",()=>setRate(1));
+document.getElementById("stopBtn").addEventListener("click",stopAudio);
+</script>
+</body>
+</html>
